@@ -1,900 +1,307 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <!-- Pure Glow Cosmetics homepage. Shared visual rules are in css/style.css. This organization pass preserves inline styles, classes, content and section order. Replace placeholders and '#' links when their content is ready. -->
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>
-   Pure Glow Cosmetics
-  </title>
-  <meta content="Beauty products from your favourite brands, carefully selected in one place." name="description"/>
-  <link href="https://fonts.googleapis.com" rel="preconnect"/>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
-  <link href="css/style.css" rel="stylesheet"/>
- </head>
- <body>
-  <div class="pg" style="width:100%;font-family:'DM Sans',sans-serif;color:#3D1020;background:#fff">
-   <!-- ANNOUNCEMENT BAR -->
-<div class="announcement-bar">
-    <div class="announcement-track">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pure Glow Cosmetics</title>
+  <meta name="description" content="Skincare, makeup and haircare from your favourite brands, delivered to your door.">
 
-        <!-- First group -->
-        <div class="announcement-group">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap">
 
-            <span class="announcement-item">
-                <svg class="truck-icon"
-                     xmlns="http://www.w3.org/2000/svg"
-                     width="23" height="23"
-                     viewBox="0 0 24 24"
-                     fill="none"
-                     stroke="currentColor"
-                     stroke-width="1.6"
-                     stroke-linecap="round"
-                     stroke-linejoin="round"
-                     aria-hidden="true">
-                    <path d="M3 6h12v12H3z"/>
-                    <path d="M15 10h4l3 4v4h-7z"/>
-                    <circle cx="7.5" cy="18" r="1.5"/>
-                    <circle cx="18.5" cy="18" r="1.5"/>
-                </svg>
-                FREE SHIPPING ON ORDERS OVER 12,000 DZD
-            </span>
+  <!-- Shared styles first, then this page's styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
 
-            <span class="announcement-separator">✦</span>
-
-            <span class="announcement-item">
-                DISCOVER YOUR BEAUTY ESSENTIALS
-            </span>
-
-            <span class="announcement-separator">✦</span>
-
-            <span class="announcement-item">
-                BEAUTY, CAREFULLY SELECTED FOR YOU
-            </span>
-
-            <span class="announcement-separator">✦</span>
-
-        </div>
-
-        <!-- Duplicate group for seamless animation -->
-        <div class="announcement-group" aria-hidden="true">
-
-            <span class="announcement-item">
-                <svg class="truck-icon"
-                     xmlns="http://www.w3.org/2000/svg"
-                     width="23" height="23"
-                     viewBox="0 0 24 24"
-                     fill="none"
-                     stroke="currentColor"
-                     stroke-width="1.6"
-                     stroke-linecap="round"
-                     stroke-linejoin="round">
-                    <path d="M3 6h12v12H3z"/>
-                    <path d="M15 10h4l3 4v4h-7z"/>
-                    <circle cx="7.5" cy="18" r="1.5"/>
-                    <circle cx="18.5" cy="18" r="1.5"/>
-                </svg>
-                FREE SHIPPING ON ORDERS OVER 12,000 DZD
-            </span>
-
-            <span class="announcement-separator">✦</span>
-
-            <span class="announcement-item">
-                DISCOVER YOUR BEAUTY ESSENTIALS
-            </span>
-
-            <span class="announcement-separator">✦</span>
-
-            <span class="announcement-item">
-                BEAUTY, CAREFULLY SELECTED FOR YOU
-            </span>
-
-            <span class="announcement-separator">✦</span>
-
-        </div>
-
-    </div>
-</div>
-   <!-- HEADER — logo, navigation and action buttons -->
-   <header style="position:sticky;top:0;z-index:50;background:rgba(81,19,38,.78);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);box-shadow:0 1px 0 rgba(255,255,255,.12);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:8px 64px">
-    <a aria-label="Pure Glow Cosmetics &mdash; home" class="lg" href="#" style="display:block">
-     <img alt="Pure Glow Cosmetics logo" src="assets/images/logo.jpg" style="display:block;width:104px;height:104px;border-radius:50%;border:2px solid #C6A36A;box-shadow:0 6px 18px rgba(0,0,0,.25)"/>
-    </a>
-    <nav aria-label="Main navigation" class="nl">
-     <a href="index.html">
-      Home
-     </a>
-     <a href="pages/skincare.html">
-      Skincare
-     </a>
-     <a href="pages/makeup.html">
-      Makeup
-     </a>
-     <a href="pages/haircare.html">
-      Haircare
-     </a>
-     <a href="#">
-      Brands
-     </a>
-     <a href="#">
-      Contact
-     </a>
-    </nav>
-    <div style="display:flex;gap:10px">
-     <button aria-label="Search" class="ib">
-      <svg aria-hidden="true" fill="none" height="28" stroke="#F5E8EB" stroke-width="1.5" viewbox="0 0 24 24" width="28">
-       <circle cx="11" cy="11" r="7">
-       </circle>
-       <path d="M20 20l-4-4">
-       </path>
-      </svg>
-     </button>
-     <button aria-label="Bag" class="ib" style="background:#C6A36A;border-color:#C6A36A">
-      <svg aria-hidden="true" fill="none" height="28" stroke="#3D1020" stroke-width="1.5" viewbox="0 0 24 24" width="28">
-       <path d="M5 8h14l-1 12H6z">
-       </path>
-       <path d="M9 8a3 3 0 016 0">
-       </path>
-      </svg>
-     </button>
-    </div>
-    <div aria-hidden="true" class="prog">
-    </div>
-   </header>
-   <!-- HERO — main introduction and call-to-action -->
-   <section class="sec hero" style="background:linear-gradient(135deg,#3D1020 0%,#511326 55%,#64182F 100%);color:#F5E8EB;padding-top:72px;padding-bottom:72px">
-    <div class="blob b1">
-    </div>
-    <div class="blob b2">
-    </div>
-    <div class="spot">
-    </div>
-    <div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:48px;align-items:center">
-     <div>
-      <div class="eb hero-a" style="color:#C6A36A">
-       Elegant beauty
-      </div>
-      <h1 class="pf" style="margin:20px 0 24px;font-size:68px;line-height:1.06;font-weight:600">
-       <span class="hw" style="--i:0">
-        Beauty
-       </span>
-       <span class="hw" style="--i:1">
-        that
-       </span>
-       <span class="hw" style="--i:2;color:#DDAEBB;font-style:italic">
-        knows
-       </span>
-       <span class="hw" style="--i:3">
-        you
-       </span>
-      </h1>
-      <p class="hero-a" style="margin:0 0 36px;font-size:18px;line-height:1.7;color:#E9D3D9;max-width:480px">
-       Your favourite beauty brands, carefully selected in one simple, pleasant shopping experience.
-      </p>
-      <div class="hero-a" style="display:flex;gap:14px;flex-wrap:wrap">
-       <a class="btn gold" href="#">
-        Shop now
-       </a>
-       <a class="btn line" href="#">
-        Find your routine
-       </a>
-      </div>
-     </div>
-     <div style="position:relative;display:flex;gap:16px;align-items:flex-end;justify-content:center">
-      <div class="glass chip" style="top:6%;left:0">
-       &starf; [RATING] &middot; [N] reviews
-      </div>
-      <div class="glass chip" style="bottom:12%;right:-4px;animation-delay:-3s">
-       New arrival &middot; [Product]
-      </div>
-      <div class="arch a1" style="width:30%;height:300px;border-radius:999px 999px 24px 24px;background:linear-gradient(160deg,#F5E8EB,#DDAEBB)">
-      </div>
-      <div class="arch a2" style="width:36%;height:420px;border-radius:999px 999px 24px 24px;background:linear-gradient(160deg,#DDAEBB,#511326);box-shadow:0 24px 48px rgba(0,0,0,.3)">
-      </div>
-      <div class="arch a3" style="width:30%;height:340px;border-radius:999px 999px 24px 24px;background:linear-gradient(160deg,#F3F1F1,#E8DCC0)">
-      </div>
-     </div>
-    </div>
-    <div style="display:flex;justify-content:center;gap:8px;margin-top:40px">
-     <span style="width:28px;height:8px;border-radius:99px;background:#C6A36A">
-     </span>
-     <span style="width:8px;height:8px;border-radius:50%;background:#DDAEBB">
-     </span>
-     <span style="width:8px;height:8px;border-radius:50%;background:#DDAEBB">
-     </span>
-    </div>
-   </section>
-   <!-- CATEGORY MARQUEE — scrolling category names -->
-   <div aria-hidden="true" class="mk">
-    <div class="mk-t">
-     <span>
-      Skincare
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Makeup
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Haircare
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      New arrivals
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Bestsellers
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Top brands
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Skincare
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Makeup
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Haircare
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      New arrivals
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Bestsellers
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Top brands
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Skincare
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Makeup
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Haircare
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      New arrivals
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Bestsellers
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Top brands
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Skincare
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Makeup
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Haircare
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      New arrivals
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Bestsellers
-      <i>
-       ✦
-      </i>
-     </span>
-     <span>
-      Top brands
-      <i>
-       ✦
-      </i>
-     </span>
-    </div>
-   </div>
-   <!-- STORE BENEFITS — delivery, packaging, returns and payment -->
-   <section style="background:#F3F1F1;padding:36px 64px">
-    <div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px">
-     <div class="rv-in" style="display:flex;gap:14px;align-items:center">
-      <svg aria-hidden="true" fill="none" height="28" stroke="#511326" stroke-width="1.5" viewbox="0 0 24 24" width="28">
-       <path d="M3 12h13l-3-3m3 3l-3 3">
-       </path>
-      </svg>
-      <div>
-       <b style="color:#511326">
-        Fast delivery
-       </b>
-       <div style="font-size:13px;color:#5F4B52">
-        [Delivery info]
-       </div>
-      </div>
-     </div>
-     <div class="rv-in" style="display:flex;gap:14px;align-items:center">
-      <svg aria-hidden="true" fill="none" height="28" stroke="#511326" stroke-width="1.5" viewbox="0 0 24 24" width="28">
-       <path d="M5 8h14l-1 12H6z">
-       </path>
-      </svg>
-      <div>
-       <b style="color:#511326">
-        Secure packaging
-       </b>
-       <div style="font-size:13px;color:#5F4B52">
-        [Packaging info]
-       </div>
-      </div>
-     </div>
-     <div class="rv-in" style="display:flex;gap:14px;align-items:center">
-      <svg aria-hidden="true" fill="none" height="28" stroke="#511326" stroke-width="1.5" viewbox="0 0 24 24" width="28">
-       <path d="M4 12a8 8 0 1 0 3-6">
-       </path>
-       <path d="M4 4v4h4">
-       </path>
-      </svg>
-      <div>
-       <b style="color:#511326">
-        Easy returns
-       </b>
-       <div style="font-size:13px;color:#5F4B52">
-        [Returns info]
-       </div>
-      </div>
-     </div>
-     <div class="rv-in" style="display:flex;gap:14px;align-items:center">
-      <svg aria-hidden="true" fill="none" height="28" stroke="#511326" stroke-width="1.5" viewbox="0 0 24 24" width="28">
-       <rect height="10" rx="2" width="16" x="4" y="10">
-       </rect>
-       <path d="M8 10V7a4 4 0 018 0v3">
-       </path>
-      </svg>
-      <div>
-       <b style="color:#511326">
-        Secure payment
-       </b>
-       <div style="font-size:13px;color:#5F4B52">
-        [Payment methods]
-       </div>
-      </div>
-     </div>
-    </div>
-   </section>
-   <!-- CATEGORIES — skincare, makeup and haircare -->
-   <section class="sec" style="background:#fff">
-    <div class="in">
-     <div class="rv-in" style="text-align:center;margin-bottom:48px">
-      <div class="eb">
-       Shop by category
-      </div>
-      <h2 class="h2">
-       <span class="w" style="--i:0">
-        Your
-       </span>
-       <span class="w" style="--i:1">
-        daily
-       </span>
-       <span class="w" style="--i:2">
-        ritual
-       </span>
-      </h2>
-     </div>
-     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px">
-      <a class="card rv-in" href="pages/skincare.html">
-       <div class="im" style="aspect-ratio:4/5;background:linear-gradient(160deg,#F5E8EB,#DDAEBB)">
-       </div>
-       <div style="padding:20px 24px 24px;display:flex;justify-content:space-between;align-items:center">
-        <div>
-         <h3 class="pf" style="margin:0;font-size:26px;color:#511326">
-          Skincare
-         </h3>
-         <div style="color:#5F4B52;font-size:14px;margin-top:4px">
-          Cleanse, hydrate, protect
-         </div>
-        </div>
-        <span class="ar">
-         &rarr;
-        </span>
-       </div>
-      </a>
-      <a class="card rv-in" href="pages/makeup.html">
-       <div class="im" style="aspect-ratio:4/5;background:linear-gradient(160deg,#DDAEBB,#511326)">
-       </div>
-       <div style="padding:20px 24px 24px;display:flex;justify-content:space-between;align-items:center">
-        <div>
-         <h3 class="pf" style="margin:0;font-size:26px;color:#511326">
-          Makeup
-         </h3>
-         <div style="color:#5F4B52;font-size:14px;margin-top:4px">
-          Colour that expresses you
-         </div>
-        </div>
-        <span class="ar">
-         &rarr;
-        </span>
-       </div>
-      </a>
-      <a class="card rv-in" href="pages/haircare.html">
-       <div class="im" style="aspect-ratio:4/5;background:linear-gradient(160deg,#F3F1F1,#E8DCC0)">
-       </div>
-       <div style="padding:20px 24px 24px;display:flex;justify-content:space-between;align-items:center">
-        <div>
-         <h3 class="pf" style="margin:0;font-size:26px;color:#511326">
-          Haircare
-         </h3>
-         <div style="color:#5F4B52;font-size:14px;margin-top:4px">
-          Strength, shine, softness
-         </div>
-        </div>
-        <span class="ar">
-         &rarr;
-        </span>
-       </div>
-      </a>
-     </div>
-    </div>
-   </section>
-   <!-- BRANDS — featured brand placeholders -->
-   <section class="sec" style="background:#FBF6F7">
-    <div class="in">
-     <div class="rv-in" style="text-align:center;margin-bottom:48px">
-      <div class="eb">
-       Our brands
-      </div>
-      <h2 class="h2">
-       <span class="w" style="--i:0">
-        Brands
-       </span>
-       <span class="w" style="--i:1">
-        you
-       </span>
-       <span class="w" style="--i:2">
-        love,
-       </span>
-       <span class="w" style="--i:3">
-        in
-       </span>
-       <span class="w" style="--i:4">
-        one
-       </span>
-       <span class="w" style="--i:5">
-        place
-       </span>
-      </h2>
-      <p style="margin:16px auto 0;max-width:520px;color:#5F4B52;line-height:1.7">
-       Beauty products from different brands, selected and gathered together for you.
-      </p>
-     </div>
-     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px">
-      <a class="card rv-in" href="#" style="display:flex;align-items:center;justify-content:center;min-height:120px;padding:24px">
-       <span class="pf" style="font-size:22px;color:#511326;letter-spacing:.08em">
-        [BRAND]
-       </span>
-      </a>
-      <a class="card rv-in" href="#" style="display:flex;align-items:center;justify-content:center;min-height:120px;padding:24px">
-       <span class="pf" style="font-size:22px;color:#511326;letter-spacing:.08em">
-        [BRAND]
-       </span>
-      </a>
-      <a class="card rv-in" href="#" style="display:flex;align-items:center;justify-content:center;min-height:120px;padding:24px">
-       <span class="pf" style="font-size:22px;color:#511326;letter-spacing:.08em">
-        [BRAND]
-       </span>
-      </a>
-      <a class="card rv-in" href="#" style="display:flex;align-items:center;justify-content:center;min-height:120px;padding:24px">
-       <span class="pf" style="font-size:22px;color:#511326;letter-spacing:.08em">
-        [BRAND]
-       </span>
-      </a>
-      <a class="card rv-in" href="#" style="display:flex;align-items:center;justify-content:center;min-height:120px;padding:24px">
-       <span class="pf" style="font-size:22px;color:#511326;letter-spacing:.08em">
-        [BRAND]
-       </span>
-      </a>
-      <a class="card rv-in" href="#" style="display:flex;align-items:center;justify-content:center;min-height:120px;padding:24px">
-       <span class="pf" style="font-size:22px;color:#511326;letter-spacing:.08em">
-        [BRAND]
-       </span>
-      </a>
-     </div>
-     <div style="text-align:center;margin-top:40px">
-      <a class="btn solid" href="#">
-       View all brands
-      </a>
-     </div>
-    </div>
-   </section>
-   <!-- CUSTOMER FAVOURITES — product placeholders and filters -->
-   <section class="sec" style="background:#F5E8EB">
-    <div class="in">
-     <div class="rv-in" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:40px">
-      <div>
-       <div class="eb">
-        Most loved
-       </div>
-       <h2 class="h2">
-        <span class="w" style="--i:0">
-         Customer
-        </span>
-        <span class="w" style="--i:1">
-         favourites
-        </span>
-       </h2>
-      </div>
-      <a class="btn solid" href="#">
-       View all products
-      </a>
-     </div>
-     <div class="rv-in" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px">
-      <button class="fc on2">
-       All
-      </button>
-      <button class="fc">
-       Skincare
-      </button>
-      <button class="fc">
-       Makeup
-      </button>
-      <button class="fc">
-       Haircare
-      </button>
-      <button aria-label="Filter by brand" class="fc">
-       All brands &dtrif;
-      </button>
-     </div>
-     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px">
-      <div class="card rv-in">
-       <div class="im" style="height:260px;background:linear-gradient(160deg,#F5E8EB,#DDAEBB);position:relative">
-        <span style="position:absolute;top:16px;left:16px;background:#511326;color:#F5E8EB;font-size:12px;padding:6px 12px;border-radius:99px">
-         New
-        </span>
-       </div>
-       <div style="padding:18px 22px 22px">
-        <div style="font-size:12px;letter-spacing:.14em;color:#8A5A6A">
-         <b style="color:#511326">
-          [BRAND]
-         </b>
-         &middot; SKINCARE
-        </div>
-        <div class="pf" style="font-size:19px;margin:6px 0 12px;color:#511326">
-         [Product name]
-        </div>
-        <div style="display:flex;justify-content:space-between;align-items:center">
-         <b>
-          [PRICE]
-         </b>
-         <button class="btn solid" style="min-height:44px;padding:0 20px;font-size:13px">
-          Add to bag
-         </button>
-        </div>
-       </div>
-      </div>
-      <div class="card rv-in">
-       <div class="im" style="height:260px;background:linear-gradient(160deg,#DDAEBB,#511326);position:relative">
-       </div>
-       <div style="padding:18px 22px 22px">
-        <div style="font-size:12px;letter-spacing:.14em;color:#8A5A6A">
-         <b style="color:#511326">
-          [BRAND]
-         </b>
-         &middot; MAKEUP
-        </div>
-        <div class="pf" style="font-size:19px;margin:6px 0 12px;color:#511326">
-         [Product name]
-        </div>
-        <div style="display:flex;justify-content:space-between;align-items:center">
-         <b>
-          [PRICE]
-         </b>
-         <button class="btn solid" style="min-height:44px;padding:0 20px;font-size:13px">
-          Add to bag
-         </button>
-        </div>
-       </div>
-      </div>
-      <div class="card rv-in">
-       <div class="im" style="height:260px;background:linear-gradient(160deg,#F3F1F1,#E8DCC0);position:relative">
-       </div>
-       <div style="padding:18px 22px 22px">
-        <div style="font-size:12px;letter-spacing:.14em;color:#8A5A6A">
-         <b style="color:#511326">
-          [BRAND]
-         </b>
-         &middot; HAIRCARE
-        </div>
-        <div class="pf" style="font-size:19px;margin:6px 0 12px;color:#511326">
-         [Product name]
-        </div>
-        <div style="display:flex;justify-content:space-between;align-items:center">
-         <b>
-          [PRICE]
-         </b>
-         <button class="btn solid" style="min-height:44px;padding:0 20px;font-size:13px">
-          Add to bag
-         </button>
-        </div>
-       </div>
-      </div>
-      <div class="card rv-in">
-       <div class="im" style="height:260px;background:linear-gradient(160deg,#64182F,#3D1020);position:relative">
-       </div>
-       <div style="padding:18px 22px 22px">
-        <div style="font-size:12px;letter-spacing:.14em;color:#8A5A6A">
-         <b style="color:#511326">
-          [BRAND]
-         </b>
-         &middot; SKINCARE
-        </div>
-        <div class="pf" style="font-size:19px;margin:6px 0 12px;color:#511326">
-         [Product name]
-        </div>
-        <div style="display:flex;justify-content:space-between;align-items:center">
-         <b>
-          [PRICE]
-         </b>
-         <button class="btn solid" style="min-height:44px;padding:0 20px;font-size:13px">
-          Add to bag
-         </button>
-        </div>
-       </div>
-      </div>
-     </div>
-    </div>
-   </section>
-   <!-- ROUTINE QUIZ PROMOTION -->
-   <section class="sec" style="background:#fff">
-    <div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:56px;align-items:center">
-     <div class="rv-in" style="min-height:460px;border-radius:28px;background:linear-gradient(135deg,#3D1020 0%,#511326 55%,#64182F 100%);display:flex;align-items:center;justify-content:center">
-      <div style="width:120px;height:240px;border-radius:16px 16px 28px 28px;background:linear-gradient(90deg,#DDAEBB,#F5E8EB);box-shadow:0 24px 40px rgba(0,0,0,.3)">
-      </div>
-     </div>
-     <div class="rv-in">
-      <div class="eb">
-       Pure &amp; simple
-      </div>
-      <h2 class="h2" style="font-size:46px">
-       <span class="w" style="--i:0">
-        A
-       </span>
-       <span class="w" style="--i:1">
-        routine
-       </span>
-       <span class="w" style="--i:2">
-        built
-       </span>
-       <span class="w" style="--i:3">
-        around
-       </span>
-       <span class="w" style="--i:4">
-        you
-       </span>
-      </h2>
-      <p style="color:#5F4B52;line-height:1.7;font-size:17px;margin:20px 0 28px">
-       Answer a few short questions and discover the products that suit you best.
-      </p>
-      <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:32px;color:#511326">
-       <div style="display:flex;gap:12px;align-items:center">
-        <span style="width:26px;height:26px;border-radius:50%;background:#C6A36A;color:#3D1020;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700">
-         &checkmark;
-        </span>
-        Skincare picks
-       </div>
-       <div style="display:flex;gap:12px;align-items:center">
-        <span style="width:26px;height:26px;border-radius:50%;background:#C6A36A;color:#3D1020;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700">
-         &checkmark;
-        </span>
-        Makeup picks
-       </div>
-       <div style="display:flex;gap:12px;align-items:center">
-        <span style="width:26px;height:26px;border-radius:50%;background:#C6A36A;color:#3D1020;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700">
-         &checkmark;
-        </span>
-        Haircare picks
-       </div>
-      </div>
-      <a class="btn solid" href="#">
-       Start the quiz
-      </a>
-     </div>
-    </div>
-   </section>
-   <!-- CUSTOMER REVIEWS — review placeholders -->
-   <section class="sec" style="background:#F3F1F1">
-    <div class="in">
-     <div class="rv-in" style="text-align:center;margin-bottom:48px">
-      <div class="eb">
-       Reviews
-      </div>
-      <h2 class="h2">
-       <span class="w" style="--i:0">
-        What
-       </span>
-       <span class="w" style="--i:1">
-        our
-       </span>
-       <span class="w" style="--i:2">
-        customers
-       </span>
-       <span class="w" style="--i:3">
-        say
-       </span>
-      </h2>
-     </div>
-     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
-      <div class="rv rv-in">
-       <div style="color:#C6A36A;font-size:18px">
-        &starf;&starf;&starf;&starf;&starf;
-       </div>
-       <p class="pf" style="font-size:20px;line-height:1.5;margin:14px 0 20px;color:#511326">
-        &ldquo;[Customer review goes here.]&rdquo;
-       </p>
-       <div style="font-size:14px;color:#5F4B52">
-        [Name], [City]
-       </div>
-      </div>
-      <div class="rv rv-in">
-       <div style="color:#C6A36A;font-size:18px">
-        &starf;&starf;&starf;&starf;&starf;
-       </div>
-       <p class="pf" style="font-size:20px;line-height:1.5;margin:14px 0 20px;color:#511326">
-        &ldquo;[Customer review goes here.]&rdquo;
-       </p>
-       <div style="font-size:14px;color:#5F4B52">
-        [Name], [City]
-       </div>
-      </div>
-      <div class="rv rv-in">
-       <div style="color:#C6A36A;font-size:18px">
-        &starf;&starf;&starf;&starf;&starf;
-       </div>
-       <p class="pf" style="font-size:20px;line-height:1.5;margin:14px 0 20px;color:#511326">
-        &ldquo;[Customer review goes here.]&rdquo;
-       </p>
-       <div style="font-size:14px;color:#5F4B52">
-        [Name], [City]
-       </div>
-      </div>
-     </div>
-    </div>
-   </section>
-   <!-- NEWSLETTER — email subscription layout -->
-   <section class="sec" style="background:linear-gradient(135deg,#3D1020 0%,#511326 55%,#64182F 100%);color:#F5E8EB;text-align:center">
-    <div class="eb" style="color:#C6A36A">
-     Join the glow
-    </div>
-    <h2 class="pf" style="margin:14px 0 12px;font-size:40px;font-weight:600">
-     Join the Pure Glow list
-    </h2>
-    <p style="margin:0 0 28px;color:#E9D3D9">
-     Early access to new arrivals and member-only offers.
+  <!-- =========== ANNOUNCEMENT BAR (shared) ===========
+       Add, remove or reword messages here. They fade one after another. -->
+  <div class="announcement" role="region" aria-label="Store announcements">
+    <p class="announcement__item is-active">
+      <svg class="announcement__icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h12v12H3z"/><path d="M15 10h4l3 4v4h-7z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="18.5" cy="18" r="1.5"/></svg>
+      <span>Free shipping on orders over 12,000 DZD</span>
     </p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-     <label for="em" style="position:absolute;left:-9999px">
-      Email address
-     </label>
-     <input id="em" placeholder="Your email address" style="width:320px;max-width:100%;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid #DDAEBB;background:#3D1020;color:#F5E8EB;font:15px 'DM Sans',sans-serif;box-sizing:border-box" type="email"/>
-     <button class="btn gold">
-      Subscribe
-     </button>
-    </div>
-   </section>
-   <!-- FOOTER — brand information, navigation and help links -->
-   <footer style="background:#3D1020;color:#DDAEBB;padding:64px 64px 28px">
-    <div class="in" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:40px">
-     <div style="max-width:320px">
-      <img alt="Pure Glow Cosmetics logo" src="assets/images/logo.jpg" style="display:block;width:200px;height:200px;border-radius:50%;border:2px solid #C6A36A"/>
-      <p style="font-size:14px;line-height:1.7;margin:12px 0 20px">
-       A space to care for yourself with confidence.
-      </p>
-      <div style="display:flex;gap:10px">
-       <a aria-label="Instagram" href="#" style="width:44px;height:44px;border-radius:50%;border:1px solid #7A3048;display:flex;align-items:center;justify-content:center;color:#F5E8EB;font-size:13px">
-        IG
-       </a>
-       <a aria-label="Facebook" href="#" style="width:44px;height:44px;border-radius:50%;border:1px solid #7A3048;display:flex;align-items:center;justify-content:center;color:#F5E8EB;font-size:13px">
-        FB
-       </a>
-       <a aria-label="X" href="#" style="width:44px;height:44px;border-radius:50%;border:1px solid #7A3048;display:flex;align-items:center;justify-content:center;color:#F5E8EB;font-size:13px">
-        X
-       </a>
-       <a aria-label="TikTok" href="#" style="width:44px;height:44px;border-radius:50%;border:1px solid #7A3048;display:flex;align-items:center;justify-content:center;color:#F5E8EB;font-size:13px">
-        TT
-       </a>
-      </div>
-     </div>
-     <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
-      <b style="color:#C6A36A;letter-spacing:.12em">
-       EXPLORE
-      </b>
-      <a href="pages/skincare.html">
-       Skincare
-      </a>
-      <a href="pages/makeup.html">
-       Makeup
-      </a>
-      <a href="pages/haircare.html">
-       Haircare
-      </a>
-      <a href="#">
-       Brands
-      </a>
-     </div>
-     <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
-      <b style="color:#C6A36A;letter-spacing:.12em">
-       HELP
-      </b>
-      <a href="#">
-       Contact
-      </a>
-      <a href="#">
-       Shipping
-      </a>
-      <a href="#">
-       Returns
-      </a>
-     </div>
-    </div>
-    <div style="border-top:1px solid #64182F;margin:40px auto 0;max-width:1200px;padding-top:24px;font-size:13px;text-align:center">
-     &copy; 2026 Pure Glow Cosmetics. All rights reserved.
-    </div>
-   </footer>
+    <p class="announcement__item">
+      <span class="announcement__symbol" aria-hidden="true">✦</span>
+      <span>A little something for your beauty routine</span>
+    </p>
+    <p class="announcement__item">
+      <span class="announcement__symbol" aria-hidden="true">✧</span>
+      <span>Your beauty, your way. Always.</span>
+    </p>
   </div>
- </body>
+
+  <!-- =========== HEADER (shared) =========== -->
+  <header class="site-header">
+    <a class="site-header__logo" href="index.html" aria-label="Pure Glow Cosmetics — home">
+      <img src="assets/images/logo.jpg" alt="Pure Glow Cosmetics logo" width="104" height="104">
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="pages/skincare.html">Skincare</a>
+      <a href="pages/makeup.html">Makeup</a>
+      <a href="pages/haircare.html">Haircare</a>
+      <a href="#brands">Brands</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" type="button" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      </button>
+      <button class="icon-btn icon-btn--gold" type="button" aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 016 0"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =========== HERO =========== -->
+    <section class="hero">
+      <div class="hero__blob hero__blob--gold"></div>
+      <div class="hero__blob hero__blob--rose"></div>
+      <div class="hero__spot"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1 class="hero__title"><span>All</span> <span>your</span> <span>favourite</span> <span>beauty</span> <span>brands,</span> <span>in</span> <span>one</span> <span>place.</span></h1>
+          <p class="hero__lead">Skincare, makeup and haircare from brands you know, and a few you’ll want to try. Order from your phone and we’ll bring it to your door.</p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#products">Browse products</a>
+            <button class="btn btn--glass" type="button" data-quiz-open>Find your routine</button>
+          </div>
+        </div>
+
+        <div class="hero__arches" aria-hidden="true">
+          <div class="arch arch--1"></div>
+          <div class="arch arch--2"></div>
+          <div class="arch arch--3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========== TICKER (decorative scrolling words) =========== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track"><span>Skincare<i>✦</i></span><span>Makeup<i>✦</i></span><span>Haircare<i>✦</i></span><span>Top brands<i>✦</i></span><span>New arrivals<i>✦</i></span><span>Bestsellers<i>✦</i></span><span>Skincare<i>✦</i></span><span>Makeup<i>✦</i></span><span>Haircare<i>✦</i></span><span>Top brands<i>✦</i></span><span>New arrivals<i>✦</i></span><span>Bestsellers<i>✦</i></span><span>Skincare<i>✦</i></span><span>Makeup<i>✦</i></span><span>Haircare<i>✦</i></span><span>Top brands<i>✦</i></span><span>New arrivals<i>✦</i></span><span>Bestsellers<i>✦</i></span><span>Skincare<i>✦</i></span><span>Makeup<i>✦</i></span><span>Haircare<i>✦</i></span><span>Top brands<i>✦</i></span><span>New arrivals<i>✦</i></span><span>Bestsellers<i>✦</i></span></div>
+    </div>
+
+    <!-- =========== STORE BENEFITS =========== -->
+    <section class="benefits" aria-label="Store benefits">
+      <div class="container benefits__grid">
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 12h13l-3-3m3 3l-3 3"/></svg>
+          <div><strong>Fast delivery</strong><span>[Delivery info]</span></div>
+        </div>
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/></svg>
+          <div><strong>Secure packaging</strong><span>[Packaging info]</span></div>
+        </div>
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6"/><path d="M4 4v4h4"/></svg>
+          <div><strong>Easy returns</strong><span>[Returns info]</span></div>
+        </div>
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+          <div><strong>Secure payment</strong><span>[Payment methods]</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========== CATEGORIES =========== -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Shop by category</p>
+          <h2 class="section-title">What are you looking for today?</h2>
+        </div>
+        <div class="grid-3">
+        <a class="card category-card" href="pages/skincare.html">
+          <div class="thumb thumb--rose"></div>
+          <div class="category-card__info">
+            <div><h3>Skincare</h3><p>Cleansers, serums and moisturisers</p></div>
+            <span class="category-card__arrow" aria-hidden="true">→</span>
+          </div>
+        </a>
+        <a class="card category-card" href="pages/makeup.html">
+          <div class="thumb thumb--blend"></div>
+          <div class="category-card__info">
+            <div><h3>Makeup</h3><p>Lips, eyes and face</p></div>
+            <span class="category-card__arrow" aria-hidden="true">→</span>
+          </div>
+        </a>
+        <a class="card category-card" href="pages/haircare.html">
+          <div class="thumb thumb--champagne"></div>
+          <div class="category-card__info">
+            <div><h3>Haircare</h3><p>Shampoos, masks and styling</p></div>
+            <span class="category-card__arrow" aria-hidden="true">→</span>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========== BRANDS =========== -->
+    <section class="section section--faint" id="brands">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Our brands</p>
+          <h2 class="section-title">The brands on our shelves</h2>
+          <p class="section-text">Some you already know, some you’re about to discover.</p>
+        </div>
+        <div class="brands__grid">
+        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
+        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
+        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
+        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
+        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
+        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
+        </div>
+        <div class="brands__more"><a class="btn btn--solid" href="#">View all brands</a></div>
+      </div>
+    </section>
+
+    <!-- =========== POPULAR PRODUCTS =========== -->
+    <section class="section section--rose" id="products">
+      <div class="container">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="eyebrow">Most loved</p>
+            <h2 class="section-title">What everyone’s adding to their bag</h2>
+          </div>
+          <a class="btn btn--solid" href="#">View all products</a>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter is-active" type="button">All</button>
+          <button class="filter" type="button">Skincare</button>
+          <button class="filter" type="button">Makeup</button>
+          <button class="filter" type="button">Haircare</button>
+          <button class="filter" type="button">All brands ▾</button>
+        </div>
+
+        <div class="products__grid">
+        <article class="card product-card">
+          <div class="thumb thumb--rose"><span class="product-card__badge">New</span></div>
+          <div class="product-card__info">
+            <div class="product-card__meta"><strong>[BRAND]</strong> · Skincare</div>
+            <h3 class="product-card__name">[Product name]</h3>
+            <div class="product-card__buy"><strong>[PRICE]</strong><button class="btn btn--solid btn--small" type="button">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card product-card">
+          <div class="thumb thumb--blend"></div>
+          <div class="product-card__info">
+            <div class="product-card__meta"><strong>[BRAND]</strong> · Makeup</div>
+            <h3 class="product-card__name">[Product name]</h3>
+            <div class="product-card__buy"><strong>[PRICE]</strong><button class="btn btn--solid btn--small" type="button">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card product-card">
+          <div class="thumb thumb--champagne"></div>
+          <div class="product-card__info">
+            <div class="product-card__meta"><strong>[BRAND]</strong> · Haircare</div>
+            <h3 class="product-card__name">[Product name]</h3>
+            <div class="product-card__buy"><strong>[PRICE]</strong><button class="btn btn--solid btn--small" type="button">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card product-card">
+          <div class="thumb thumb--burgundy"></div>
+          <div class="product-card__info">
+            <div class="product-card__meta"><strong>[BRAND]</strong> · Skincare</div>
+            <h3 class="product-card__name">[Product name]</h3>
+            <div class="product-card__buy"><strong>[PRICE]</strong><button class="btn btn--solid btn--small" type="button">Add to bag</button></div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========== REVIEWS =========== -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Reviews</p>
+          <h2 class="section-title">Kind words from our customers</h2>
+        </div>
+        <div class="grid-3">
+        <figure class="card review-card" data-effects="off">
+          <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“[Customer review goes here.]”</blockquote>
+          <figcaption><cite>[Name], [City]</cite></figcaption>
+        </figure>
+        <figure class="card review-card" data-effects="off">
+          <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“[Customer review goes here.]”</blockquote>
+          <figcaption><cite>[Name], [City]</cite></figcaption>
+        </figure>
+        <figure class="card review-card" data-effects="off">
+          <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“[Customer review goes here.]”</blockquote>
+          <figcaption><cite>[Name], [City]</cite></figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========== NEWSLETTER =========== -->
+    <section class="section section--dark newsletter">
+      <p class="eyebrow">Stay in touch</p>
+      <h2 class="newsletter__title">Be the first to hear about new arrivals</h2>
+      <p class="newsletter__text">One email every now and then. No spam, and you can unsubscribe any time.</p>
+      <form class="newsletter__form" action="#" method="post">
+        <label for="newsletter-email">Email address</label>
+        <input id="newsletter-email" name="email" type="email" placeholder="Your email address" required>
+        <button class="btn btn--gold" type="submit">Sign me up</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- =========== FOOTER (shared) =========== -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <img src="assets/images/logo-.jpg" alt="Pure Glow Cosmetics logo" width="200" height="200">
+        <p>Beauty from many brands, chosen with care and delivered to your door.</p>
+        <div class="site-footer__social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="X">X</a>
+          <a href="#" aria-label="TikTok">TT</a>
+        </div>
+      </div>
+      <nav class="site-footer__col" aria-label="Explore">
+        <h2>Explore</h2>
+        <a href="pages/skincare.html">Skincare</a>
+        <a href="pages/makeup.html">Makeup</a>
+        <a href="pages/haircare.html">Haircare</a>
+        <a href="#brands">Brands</a>
+      </nav>
+      <nav class="site-footer__col" aria-label="Help">
+        <h2>Help</h2>
+        <a href="#">Contact</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+      </nav>
+    </div>
+    <p class="site-footer__legal container">© 2026 Pure Glow Cosmetics. All rights reserved.</p>
+  </footer>
+
+  <!-- =========== QUIZ (opened by any button with data-quiz-open) =========== -->
+  <dialog class="quiz" id="quiz" aria-labelledby="quiz-title">
+    <button class="quiz__close" type="button" data-quiz-close aria-label="Close quiz">×</button>
+    <div class="quiz__body" id="quiz-body"></div>
+  </dialog>
+
+  <!-- Shared script first, then this page's scripts -->
+  <script src="js/main.js" defer></script>
+  <script src="js/effects.js" defer></script>
+  <script src="js/home.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</body>
 </html>
