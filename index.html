@@ -3,41 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pure Glow Cosmetics</title>
-  <meta name="description" content="Skincare, makeup and haircare from your favourite brands, delivered to your door.">
+  <title>Pure Glow Cosmetics | Beauty, thoughtfully chosen</title>
+  <meta name="description" content="Discover skincare, makeup and haircare selected for the way you like to feel, look and care for yourself.">
+  <meta name="theme-color" content="#511326">
+
+  <!-- Favicon (TODO: replace with a dedicated square "PG" icon: favicon.ico, 32x32 and 180x180 PNG) -->
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+  <link rel="apple-touch-icon" href="assets/images/logo.jpg">
+
+  <!-- Open Graph (TODO: change the domain if you move to a custom one; ideal share image is 1200x630) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pure Glow Cosmetics">
+  <meta property="og:title" content="Pure Glow Cosmetics | Beauty, thoughtfully chosen">
+  <meta property="og:description" content="Discover skincare, makeup and haircare selected for the way you like to feel, look and care for yourself.">
+  <meta property="og:url" content="https://pure-glow-cosmetics.pages.dev/">
+  <meta property="og:image" content="https://pure-glow-cosmetics.pages.dev/assets/images/logo.jpg">
+  <meta property="og:image:alt" content="Pure Glow Cosmetics logo">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap">
 
-  <!-- Shared styles first, then this page's styles -->
+  
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/home.css">
-  <link rel="stylesheet" href="css/quiz.css">
 </head>
 <body>
 
-  <!-- =========== ANNOUNCEMENT BAR (shared) ===========
-       Add, remove or reword messages here. They fade one after another. -->
+  
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
   <div class="announcement" role="region" aria-label="Store announcements">
     <p class="announcement__item is-active">
       <svg class="announcement__icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h12v12H3z"/><path d="M15 10h4l3 4v4h-7z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="18.5" cy="18" r="1.5"/></svg>
       <span>Free shipping on orders over 12,000 DZD</span>
     </p>
     <p class="announcement__item">
-      <span class="announcement__symbol" aria-hidden="true">✦</span>
-      <span>A little something for your beauty routine</span>
+      <span class="announcement__symbol" aria-hidden="true"></span>
+      <span>Beauty finds worth making your own.</span>
     </p>
     <p class="announcement__item">
-      <span class="announcement__symbol" aria-hidden="true">✧</span>
-      <span>Your beauty, your way. Always.</span>
+      <span class="announcement__symbol" aria-hidden="true"></span>
+      <span>Skincare, makeup and haircare — brought together with intention.</span>
     </p>
   </div>
 
-  <!-- =========== HEADER (shared) =========== -->
+  
   <header class="site-header">
     <a class="site-header__logo" href="index.html" aria-label="Pure Glow Cosmetics — home">
-      <img src="assets/images/logo.jpg" alt="Pure Glow Cosmetics logo" width="104" height="104">
+      <img src="assets/images/logo.jpg" alt="Pure Glow Cosmetics logo" width="64" height="64">
     </a>
 
     <nav class="site-nav" aria-label="Main navigation">
@@ -46,10 +59,10 @@
       <a href="pages/makeup.html">Makeup</a>
       <a href="pages/haircare.html">Haircare</a>
       <a href="#brands">Brands</a>
-      <a href="#">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
 
-    <div class="site-header__actions">
+    <div class="site-header__actions" aria-label="Shopping tools">
       <button class="icon-btn" type="button" aria-label="Search">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
       </button>
@@ -61,18 +74,17 @@
 
   <main>
 
-    <!-- =========== HERO =========== -->
-    <section class="hero">
-      <div class="hero__blob hero__blob--gold"></div>
-      <div class="hero__blob hero__blob--rose"></div>
-      <div class="hero__spot"></div>
+    
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__blob" aria-hidden="true"></div>
+      <div class="hero__spot" aria-hidden="true"></div>
 
       <div class="container hero__grid">
         <div class="hero__text">
-          <h1 class="hero__title"><span>All</span> <span>your</span> <span>favourite</span> <span>beauty</span> <span>brands,</span> <span>in</span> <span>one</span> <span>place.</span></h1>
-          <p class="hero__lead">Skincare, makeup and haircare from brands you know, and a few you’ll want to try. Order from your phone and we’ll bring it to your door.</p>
+          <h1 class="hero__title" id="hero-title">Beauty you will want to keep close at hand.</h1>
+          <p class="hero__lead">From everyday skincare to the finishing touch, explore a collection chosen for quality, character and the pleasure of using it. Find trusted favourites alongside something new.</p>
           <div class="hero__actions">
-            <a class="btn btn--gold" href="#products">Browse products</a>
+            <a class="btn btn--gold" href="#products">Shop the collection</a>
             <button class="btn btn--glass" type="button" data-quiz-open>Find your routine</button>
           </div>
         </div>
@@ -85,13 +97,13 @@
       </div>
     </section>
 
-    <!-- =========== TICKER (decorative scrolling words) =========== -->
+    
     <div class="ticker" aria-hidden="true">
-      <div class="ticker__track"><span>Skincare<i>✦</i></span><span>Makeup<i>✦</i></span><span>Haircare<i>✦</i></span><span>Top brands<i>✦</i></span><span>New arrivals<i>✦</i></span><span>Bestsellers<i>✦</i></span><span>Skincare<i>✦</i></span><span>Makeup<i>✦</i></span><span>Haircare<i>✦</i></span><span>Top brands<i>✦</i></span><span>New arrivals<i>✦</i></span><span>Bestsellers<i>✦</i></span><span>Skincare<i>✦</i></span><span>Makeup<i>✦</i></span><span>Haircare<i>✦</i></span><span>Top brands<i>✦</i></span><span>New arrivals<i>✦</i></span><span>Bestsellers<i>✦</i></span><span>Skincare<i>✦</i></span><span>Makeup<i>✦</i></span><span>Haircare<i>✦</i></span><span>Top brands<i>✦</i></span><span>New arrivals<i>✦</i></span><span>Bestsellers<i>✦</i></span></div>
+      <div class="ticker__track"><span>Skincare<i></i></span><span>Makeup<i></i></span><span>Haircare<i></i></span><span>Top brands<i></i></span><span>New arrivals<i></i></span><span>Bestsellers<i></i></span><span>Skincare<i></i></span><span>Makeup<i></i></span><span>Haircare<i></i></span><span>Top brands<i></i></span><span>New arrivals<i></i></span><span>Bestsellers<i></i></span><span>Skincare<i></i></span><span>Makeup<i></i></span><span>Haircare<i></i></span><span>Top brands<i></i></span><span>New arrivals<i></i></span><span>Bestsellers<i></i></span><span>Skincare<i></i></span><span>Makeup<i></i></span><span>Haircare<i></i></span><span>Top brands<i></i></span><span>New arrivals<i></i></span><span>Bestsellers<i></i></span></div>
     </div>
 
-    <!-- =========== STORE BENEFITS =========== -->
-    <section class="benefits" aria-label="Store benefits">
+    
+    <section class="benefits" id="store-info" aria-label="Store benefits">
       <div class="container benefits__grid">
         <div class="benefit">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 12h13l-3-3m3 3l-3 3"/></svg>
@@ -112,32 +124,32 @@
       </div>
     </section>
 
-    <!-- =========== CATEGORIES =========== -->
-    <section class="section section--white">
+    
+    <section class="section section--white" aria-labelledby="categories-title">
       <div class="container">
-        <div class="section__head">
-          <p class="eyebrow">Shop by category</p>
-          <h2 class="section-title">What are you looking for today?</h2>
+        <div class="section__head reveal">
+          <p class="eyebrow">Explore the collection</p>
+          <h2 class="section-title" id="categories-title">Your routine, your way.</h2>
         </div>
-        <div class="grid-3">
+        <div class="grid-3 reveal">
         <a class="card category-card" href="pages/skincare.html">
           <div class="thumb thumb--rose"></div>
           <div class="category-card__info">
-            <div><h3>Skincare</h3><p>Cleansers, serums and moisturisers</p></div>
+            <div><h3>Skincare</h3><p>Cleansers, targeted treatments and daily hydration</p></div>
             <span class="category-card__arrow" aria-hidden="true">→</span>
           </div>
         </a>
         <a class="card category-card" href="pages/makeup.html">
           <div class="thumb thumb--blend"></div>
           <div class="category-card__info">
-            <div><h3>Makeup</h3><p>Lips, eyes and face</p></div>
+            <div><h3>Makeup</h3><p>Colour and essentials for every look</p></div>
             <span class="category-card__arrow" aria-hidden="true">→</span>
           </div>
         </a>
         <a class="card category-card" href="pages/haircare.html">
           <div class="thumb thumb--champagne"></div>
           <div class="category-card__info">
-            <div><h3>Haircare</h3><p>Shampoos, masks and styling</p></div>
+            <div><h3>Haircare</h3><p>Care, repair and styling for every hair day</p></div>
             <span class="category-card__arrow" aria-hidden="true">→</span>
           </div>
         </a>
@@ -145,75 +157,80 @@
       </div>
     </section>
 
-    <!-- =========== BRANDS =========== -->
-    <section class="section section--faint" id="brands">
+    
+    <section class="section section--faint" id="brands" aria-labelledby="brands-title">
       <div class="container">
-        <div class="section__head">
-          <p class="eyebrow">Our brands</p>
-          <h2 class="section-title">The brands on our shelves</h2>
-          <p class="section-text">Some you already know, some you’re about to discover.</p>
+        <div class="section__head reveal">
+          <p class="eyebrow">The names we carry</p>
+          <h2 class="section-title" id="brands-title">Brands with something to offer.</h2>
+          <p class="section-text">Explore the labels we believe deserve a place on your shelf — from familiar favourites to new discoveries.</p>
         </div>
-        <div class="brands__grid">
-        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
-        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
-        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
-        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
-        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
-        <a class="card brand-tile" href="#"><span>[BRAND]</span></a>
+        <div class="brands__grid reveal">
+        <a class="card brand-tile" href="#products"><span>[BRAND]</span></a>
+        <a class="card brand-tile" href="#products"><span>[BRAND]</span></a>
+        <a class="card brand-tile" href="#products"><span>[BRAND]</span></a>
+        <a class="card brand-tile" href="#products"><span>[BRAND]</span></a>
+        <a class="card brand-tile" href="#products"><span>[BRAND]</span></a>
+        <a class="card brand-tile" href="#products"><span>[BRAND]</span></a>
         </div>
-        <div class="brands__more"><a class="btn btn--solid" href="#">View all brands</a></div>
+        <!-- TODO: point to pages/brands.html once that page exists -->
+        <div class="brands__more"><a class="btn btn--solid" href="#brands">View all brands</a></div>
       </div>
     </section>
 
-    <!-- =========== POPULAR PRODUCTS =========== -->
-    <section class="section section--rose" id="products">
+    
+    <section class="section section--rose" id="products" aria-labelledby="products-title">
       <div class="container">
         <div class="section__head section__head--split">
           <div>
-            <p class="eyebrow">Most loved</p>
-            <h2 class="section-title">What everyone’s adding to their bag</h2>
+            <p class="eyebrow">Shop the selection</p>
+            <h2 class="section-title" id="products-title">Worth adding to your routine.</h2>
           </div>
-          <a class="btn btn--solid" href="#">View all products</a>
+          <a class="btn btn--solid" href="#products">Shop all products</a>
         </div>
 
         <div class="filters" role="group" aria-label="Filter products">
-          <button class="filter is-active" type="button">All</button>
-          <button class="filter" type="button">Skincare</button>
-          <button class="filter" type="button">Makeup</button>
-          <button class="filter" type="button">Haircare</button>
-          <button class="filter" type="button">All brands ▾</button>
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="skincare" aria-pressed="false">Skincare</button>
+          <button class="filter" type="button" data-filter="makeup" aria-pressed="false">Makeup</button>
+          <button class="filter" type="button" data-filter="haircare" aria-pressed="false">Haircare</button>
+          <a class="filter" href="#brands">Shop by brand</a>
         </div>
 
-        <div class="products__grid">
-        <article class="card product-card">
+        <div class="products__grid reveal">
+        <article class="card product-card" data-category="skincare">
           <div class="thumb thumb--rose"><span class="product-card__badge">New</span></div>
           <div class="product-card__info">
             <div class="product-card__meta"><strong>[BRAND]</strong> · Skincare</div>
-            <h3 class="product-card__name">[Product name]</h3>
+            <p class="product-card__rating" aria-label="Customer rating">[RATING]</p>
+            <h3 class="product-card__name">[PRODUCT NAME]</h3>
             <div class="product-card__buy"><strong>[PRICE]</strong><button class="btn btn--solid btn--small" type="button">Add to bag</button></div>
           </div>
         </article>
-        <article class="card product-card">
+        <article class="card product-card" data-category="makeup">
           <div class="thumb thumb--blend"></div>
           <div class="product-card__info">
             <div class="product-card__meta"><strong>[BRAND]</strong> · Makeup</div>
-            <h3 class="product-card__name">[Product name]</h3>
+            <p class="product-card__rating" aria-label="Customer rating">[RATING]</p>
+            <h3 class="product-card__name">[PRODUCT NAME]</h3>
             <div class="product-card__buy"><strong>[PRICE]</strong><button class="btn btn--solid btn--small" type="button">Add to bag</button></div>
           </div>
         </article>
-        <article class="card product-card">
+        <article class="card product-card" data-category="haircare">
           <div class="thumb thumb--champagne"></div>
           <div class="product-card__info">
             <div class="product-card__meta"><strong>[BRAND]</strong> · Haircare</div>
-            <h3 class="product-card__name">[Product name]</h3>
+            <p class="product-card__rating" aria-label="Customer rating">[RATING]</p>
+            <h3 class="product-card__name">[PRODUCT NAME]</h3>
             <div class="product-card__buy"><strong>[PRICE]</strong><button class="btn btn--solid btn--small" type="button">Add to bag</button></div>
           </div>
         </article>
-        <article class="card product-card">
+        <article class="card product-card" data-category="skincare">
           <div class="thumb thumb--burgundy"></div>
           <div class="product-card__info">
             <div class="product-card__meta"><strong>[BRAND]</strong> · Skincare</div>
-            <h3 class="product-card__name">[Product name]</h3>
+            <p class="product-card__rating" aria-label="Customer rating">[RATING]</p>
+            <h3 class="product-card__name">[PRODUCT NAME]</h3>
             <div class="product-card__buy"><strong>[PRICE]</strong><button class="btn btn--solid btn--small" type="button">Add to bag</button></div>
           </div>
         </article>
@@ -221,26 +238,26 @@
       </div>
     </section>
 
-    <!-- =========== REVIEWS =========== -->
-    <section class="section section--white">
+    
+    <section class="section section--white" aria-labelledby="reviews-title">
       <div class="container">
-        <div class="section__head">
+        <div class="section__head reveal">
           <p class="eyebrow">Reviews</p>
-          <h2 class="section-title">Kind words from our customers</h2>
+          <h2 class="section-title" id="reviews-title">A few words from our customers.</h2>
         </div>
-        <div class="grid-3">
+        <div class="grid-3 reveal">
         <figure class="card review-card" data-effects="off">
-          <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <div class="review-card__stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>“[Customer review goes here.]”</blockquote>
           <figcaption><cite>[Name], [City]</cite></figcaption>
         </figure>
         <figure class="card review-card" data-effects="off">
-          <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <div class="review-card__stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>“[Customer review goes here.]”</blockquote>
           <figcaption><cite>[Name], [City]</cite></figcaption>
         </figure>
         <figure class="card review-card" data-effects="off">
-          <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <div class="review-card__stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>“[Customer review goes here.]”</blockquote>
           <figcaption><cite>[Name], [City]</cite></figcaption>
         </figure>
@@ -248,32 +265,34 @@
       </div>
     </section>
 
-    <!-- =========== NEWSLETTER =========== -->
-    <section class="section section--dark newsletter">
-      <p class="eyebrow">Stay in touch</p>
-      <h2 class="newsletter__title">Be the first to hear about new arrivals</h2>
-      <p class="newsletter__text">One email every now and then. No spam, and you can unsubscribe any time.</p>
-      <form class="newsletter__form" action="#" method="post">
-        <label for="newsletter-email">Email address</label>
-        <input id="newsletter-email" name="email" type="email" placeholder="Your email address" required>
-        <button class="btn btn--gold" type="submit">Sign me up</button>
-      </form>
+    
+    <section class="section section--dark newsletter" aria-labelledby="newsletter-title">
+      <div class="container reveal">
+        <p class="eyebrow">The Pure Glow edit</p>
+        <h2 class="newsletter__title" id="newsletter-title">A little beauty inspiration, delivered.</h2>
+        <p class="newsletter__text">Be first to hear about new arrivals, discover products we love and receive occasional updates from Pure Glow. Only the things worth sharing.</p>
+        <form class="newsletter__form" action="#" method="post">
+          <label for="newsletter-email">Email address</label>
+          <input id="newsletter-email" name="email" type="email" placeholder="Your email address" required>
+          <button class="btn btn--gold" type="submit">Subscribe</button>
+        </form>
+      </div>
     </section>
 
   </main>
 
-  <!-- =========== FOOTER (shared) =========== -->
+  
   <footer class="site-footer">
     <div class="container site-footer__grid">
       <div class="site-footer__brand">
-        <img src="assets/images/logo.jpg" alt="Pure Glow Cosmetics logo" width="200" height="200">
-        <p>Beauty from many brands, chosen with care and delivered to your door.</p>
-        <div class="site-footer__social">
-          <a href="#" aria-label="Instagram">IG</a>
-          <a href="#" aria-label="Facebook">FB</a>
-          <a href="#" aria-label="X">X</a>
-          <a href="#" aria-label="TikTok">TT</a>
-        </div>
+        <img src="assets/images/logo.jpg" alt="Pure Glow Cosmetics logo" width="180" height="180">
+        <p>Beauty essentials and discoveries, selected with care.</p>
+        <nav class="site-footer__social" aria-label="Social media">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.1 4.2 5 4.4"/></svg></a>
+        </nav>
       </div>
       <nav class="site-footer__col" aria-label="Explore">
         <h2>Explore</h2>
@@ -282,26 +301,26 @@
         <a href="pages/haircare.html">Haircare</a>
         <a href="#brands">Brands</a>
       </nav>
-      <nav class="site-footer__col" aria-label="Help">
+      <nav class="site-footer__col" id="contact" aria-label="Help">
         <h2>Help</h2>
-        <a href="#">Contact</a>
-        <a href="#">Shipping</a>
-        <a href="#">Returns</a>
+        <!-- TODO: replace with your real contact email -->
+        <a href="mailto:hello@pureglow.example">Contact</a>
+        <a href="#store-info">Shipping</a>
+        <a href="#store-info">Returns</a>
       </nav>
     </div>
     <p class="site-footer__legal container">© 2026 Pure Glow Cosmetics. All rights reserved.</p>
   </footer>
 
-  <!-- =========== QUIZ (opened by any button with data-quiz-open) =========== -->
-  <dialog class="quiz" id="quiz" aria-labelledby="quiz-title">
+  
+  <dialog class="quiz" id="quiz" aria-label="Beauty edit quiz">
     <button class="quiz__close" type="button" data-quiz-close aria-label="Close quiz">×</button>
     <div class="quiz__body" id="quiz-body"></div>
   </dialog>
 
-  <!-- Shared script first, then this page's scripts -->
+  
   <script src="js/main.js" defer></script>
-  <script src="js/effects.js" defer></script>
   <script src="js/home.js" defer></script>
-  <script src="js/quiz.js" defer></script>
+
 </body>
 </html>
