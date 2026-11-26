@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haircare packs | Pure Glow Cosmetics</title>
+  <meta name="description" content="Haircare packs for oily, dry, damaged and curly hair. Take a short quiz, then buy the full pack or only the products you need.">
+  <meta name="theme-color" content="#511326">
+  <link rel="icon" type="image/jpeg" href="../assets/images/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/haircare.css">
+</head>
+<body>
+
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
+  <div class="announcement" role="region" aria-label="Store announcements">
+    <p class="announcement__item is-active">
+      <svg class="announcement__icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h12v12H3z"/><path d="M15 10h4l3 4v4h-7z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="18.5" cy="18" r="1.5"/></svg>
+      <span>Free shipping on orders over 12,000 DZD</span>
+    </p>
+    <p class="announcement__item">
+      <span class="announcement__symbol" aria-hidden="true"></span>
+      <span>Beauty finds worth making your own.</span>
+    </p>
+    <p class="announcement__item">
+      <span class="announcement__symbol" aria-hidden="true"></span>
+      <span>Skincare, makeup and haircare — brought together with intention.</span>
+    </p>
+  </div>
+
+ 
+  <header class="site-header">
+    <a class="site-header__logo" href="../index.html" aria-label="Pure Glow Cosmetics — home">
+      <img src="../assets/images/logo.jpg" alt="Pure Glow Cosmetics logo" width="64" height="64">
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="skincare.html">Skincare</a>
+      <a href="makeup.html">Makeup</a>
+      <a href="haircare.html" aria-current="page">Haircare</a>
+      <a href="../index.html#brands">Brands</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="site-header__actions" aria-label="Shopping tools">
+      <button class="icon-btn" type="button" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      </button>
+      <button class="icon-btn icon-btn--gold bag-btn" type="button" aria-label="Shopping bag" data-bag-open>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 016 0"/></svg>
+        <span class="bag-btn__count" id="bag-count" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--dark hair-hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="eyebrow">Haircare</p>
+        <h1 class="hair-hero__title" id="hero-title">A routine for the hair you have.</h1>
+        <p class="hair-hero__lead">Packs for oily, dry, damaged and curly hair. Buy the full routine or only the products you need.</p>
+        <div class="hair-hero__actions">
+          <button class="btn btn--gold" type="button" data-quiz-open>Take the hair quiz</button>
+          <a class="btn btn--glass" href="#packs">Choose by myself</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--rose" id="packs" aria-labelledby="packs-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Shop by hair type</p>
+          <h2 class="section-title" id="packs-title">Find your pack.</h2>
+          <p class="section-text">Every product is selected to start. Untick the ones you do not want.</p>
+          <p class="price-note">Sample prices.</p>
+        </div>
+        <p class="last-result" id="last-result" hidden>Your last quiz result: <button class="quiz__link" type="button"></button></p>
+        <div class="filters" role="group" aria-label="Filter packs by hair type">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Show all packs</button>
+          <button class="filter" type="button" data-filter="oily" aria-pressed="false">Oily</button>
+          <button class="filter" type="button" data-filter="dry" aria-pressed="false">Dry</button>
+          <button class="filter" type="button" data-filter="damaged" aria-pressed="false">Damaged</button>
+          <button class="filter" type="button" data-filter="curly" aria-pressed="false">Curly</button>
+          <button class="filter filter--quiz" type="button" data-quiz-open>Take the quiz</button>
+        </div>
+        <div class="packs">
+        <article class="pack" id="pack-oily" data-type="oily" aria-labelledby="pack-oily-title">
+          <figure class="pack__media">
+            <img src="../assets/images/loreal-oily-pack.webp" alt="L'Oréal Professionnel Scalp Advanced Anti-Oiliness products: Oily hair pack" width="1024" height="1024" loading="lazy">
+          </figure>
+          <div class="pack__content">
+            <p class="pack__match" hidden>Your quiz match</p>
+            <img class="pack__logo" src="../assets/images/loreal-logo.svg" alt="L'Oréal Professionnel" width="120" height="32">
+            <h3 class="pack__title" id="pack-oily-title" tabindex="-1">Oily hair pack</h3>
+            <p class="pack__range">Scalp Advanced Anti-Oiliness</p>
+            <p class="pack__who">For an oily scalp that needs washing often.</p>
+            <h4 class="pack__heading">Key ingredients</h4>
+            <ul class="pack__ingredients">
+              <li><strong>Clay</strong> absorbs excess oil from the scalp.</li>
+              <li><strong>AHA</strong> gently exfoliates the scalp.</li>
+              <li><strong>Niacinamide</strong> a form of vitamin B3, used across the range.</li>
+            </ul>
+            <h4 class="pack__heading">Benefits</h4>
+            <ul class="pack__benefits">
+              <li>A cleaner, fresher scalp</li>
+              <li>Light hair with more volume</li>
+            </ul>
+            <fieldset class="pack__items">
+              <legend class="pack__heading">Your routine: choose your products</legend>
+              <ul>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="scalp-shampoo" data-name="Anti-oiliness Dermo-Purifier shampoo" data-price="3500">
+                  <span class="item__body"><span class="item__step">Step 1</span><span class="item__name">Anti-oiliness Dermo-Purifier shampoo</span><span class="item__text">Lather gently on a wet scalp, then rinse.</span></span>
+                  <span class="item__price">3,500 DZD</span>
+                </label>
+              </li>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="scalp-clay" data-name="2-in-1 Deep Purifier Clay" data-price="4500">
+                  <span class="item__body"><span class="item__step">Step 2</span><span class="item__name">2-in-1 Deep Purifier Clay</span><span class="item__text">Use as a shampoo, or as a mask for 3–5 minutes.</span></span>
+                  <span class="item__price">4,500 DZD</span>
+                </label>
+              </li>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="scalp-soother" data-name="Anti-discomfort Intense Soother" data-price="4000">
+                  <span class="item__body"><span class="item__step">Step 3</span><span class="item__name">Anti-discomfort Intense Soother</span><span class="item__text">Optional, for a sensitive scalp. Leave on 3–5 minutes, then rinse.</span></span>
+                  <span class="item__price">4,000 DZD</span>
+                </label>
+              </li>
+              </ul>
+            </fieldset>
+            <div class="pack__buy">
+              <p class="pack__total" aria-live="polite">Total: <strong></strong></p>
+              <button class="btn btn--solid pack__add" type="button" disabled>Add to bag</button>
+            </div>
+          </div>
+        </article>
+        <article class="pack" id="pack-dry" data-type="dry" aria-labelledby="pack-dry-title">
+          <figure class="pack__media">
+            <img src="../assets/images/loreal-dry-pack.webp" alt="L'Oréal Professionnel Nutrifier products: Dry hair pack" width="1024" height="1024" loading="lazy">
+          </figure>
+          <div class="pack__content">
+            <p class="pack__match" hidden>Your quiz match</p>
+            <img class="pack__logo" src="../assets/images/loreal-logo.svg" alt="L'Oréal Professionnel" width="120" height="32">
+            <h3 class="pack__title" id="pack-dry-title" tabindex="-1">Dry hair pack</h3>
+            <p class="pack__range">Nutrifier</p>
+            <p class="pack__who">For dry, undernourished hair.</p>
+            <h4 class="pack__heading">Key ingredients</h4>
+            <ul class="pack__ingredients">
+              <li><strong>Glycerol</strong> helps hydrate the hair.</li>
+              <li><strong>Coconut oil</strong> nourishes and adds shine.</li>
+            </ul>
+            <h4 class="pack__heading">Benefits</h4>
+            <ul class="pack__benefits">
+              <li>Softer, smoother hair</li>
+              <li>Less frizz</li>
+            </ul>
+            <fieldset class="pack__items">
+              <legend class="pack__heading">Your routine: choose your products</legend>
+              <ul>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="nutrifier-shampoo" data-name="Nutrifier shampoo" data-price="3200">
+                  <span class="item__body"><span class="item__step">Step 1</span><span class="item__name">Nutrifier shampoo</span><span class="item__text">Massage into wet hair, then rinse.</span></span>
+                  <span class="item__price">3,200 DZD</span>
+                </label>
+              </li>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="nutrifier-mask" data-name="Nutrifier mask" data-price="4200">
+                  <span class="item__body"><span class="item__step">Step 2</span><span class="item__name">Nutrifier mask</span><span class="item__text">Apply to towel-dried hair for 3–5 minutes, then rinse.</span></span>
+                  <span class="item__price">4,200 DZD</span>
+                </label>
+              </li>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="nutrifier-serum" data-name="Nutrifier serum" data-price="4000">
+                  <span class="item__body"><span class="item__step">Step 3</span><span class="item__name">Nutrifier serum</span><span class="item__text">Apply a few drops to the lengths and ends.</span></span>
+                  <span class="item__price">4,000 DZD</span>
+                </label>
+              </li>
+              </ul>
+            </fieldset>
+            <div class="pack__buy">
+              <p class="pack__total" aria-live="polite">Total: <strong></strong></p>
+              <button class="btn btn--solid pack__add" type="button" disabled>Add to bag</button>
+            </div>
+          </div>
+        </article>
+        <article class="pack" id="pack-damaged" data-type="damaged" aria-labelledby="pack-damaged-title">
+          <figure class="pack__media">
+            <img src="../assets/images/loreal-damaged-pack.webp" alt="L'Oréal Professionnel Absolut Repair Molecular products: Damaged hair pack" width="1024" height="1024" loading="lazy">
+          </figure>
+          <div class="pack__content">
+            <p class="pack__match" hidden>Your quiz match</p>
+            <img class="pack__logo" src="../assets/images/loreal-logo.svg" alt="L'Oréal Professionnel" width="120" height="32">
+            <h3 class="pack__title" id="pack-damaged-title" tabindex="-1">Damaged hair pack</h3>
+            <p class="pack__range">Absolut Repair Molecular</p>
+            <p class="pack__who">For hair damaged by colouring, lightening or heat.</p>
+            <h4 class="pack__heading">Key ingredients</h4>
+            <ul class="pack__ingredients">
+              <li><strong>Peptide bonder</strong> helps repair the inner structure of the hair.</li>
+              <li><strong>5 amino acids</strong> replace some of those that damaged hair loses.</li>
+            </ul>
+            <h4 class="pack__heading">Benefits</h4>
+            <ul class="pack__benefits">
+              <li>Stronger, more supple hair</li>
+              <li>Smoothness and shine</li>
+            </ul>
+            <fieldset class="pack__items">
+              <legend class="pack__heading">Your routine: choose your products</legend>
+              <ul>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="repair-shampoo" data-name="Absolut Repair Molecular shampoo" data-price="3800">
+                  <span class="item__body"><span class="item__step">Step 1</span><span class="item__name">Absolut Repair Molecular shampoo</span><span class="item__text">Massage onto the scalp, then rinse.</span></span>
+                  <span class="item__price">3,800 DZD</span>
+                </label>
+              </li>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="repair-serum" data-name="Absolut Repair Molecular rinse-off serum" data-price="5200">
+                  <span class="item__body"><span class="item__step">Step 2</span><span class="item__name">Absolut Repair Molecular rinse-off serum</span><span class="item__text">After shampoo, apply to wet lengths and ends, then rinse.</span></span>
+                  <span class="item__price">5,200 DZD</span>
+                </label>
+              </li>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="repair-mask" data-name="Absolut Repair Molecular mask" data-price="4800">
+                  <span class="item__body"><span class="item__step">Step 3</span><span class="item__name">Absolut Repair Molecular mask</span><span class="item__text">Apply after the serum and rinse. Follow the time on the label.</span></span>
+                  <span class="item__price">4,800 DZD</span>
+                </label>
+              </li>
+              </ul>
+            </fieldset>
+            <div class="pack__buy">
+              <p class="pack__total" aria-live="polite">Total: <strong></strong></p>
+              <button class="btn btn--solid pack__add" type="button" disabled>Add to bag</button>
+            </div>
+          </div>
+        </article>
+        <article class="pack" id="pack-curly" data-type="curly" aria-labelledby="pack-curly-title">
+          <figure class="pack__media">
+            <img src="../assets/images/loreal-curly-pack.webp" alt="L'Oréal Professionnel Curl Expression products: Curly hair pack" width="1024" height="1024" loading="lazy">
+          </figure>
+          <div class="pack__content">
+            <p class="pack__match" hidden>Your quiz match</p>
+            <img class="pack__logo" src="../assets/images/loreal-logo.svg" alt="L'Oréal Professionnel" width="120" height="32">
+            <h3 class="pack__title" id="pack-curly-title" tabindex="-1">Curly hair pack</h3>
+            <p class="pack__range">Curl Expression</p>
+            <p class="pack__who">For curls and coils that need moisture.</p>
+            <h4 class="pack__heading">Key ingredients</h4>
+            <ul class="pack__ingredients">
+              <li><strong>Glycerin</strong> helps hair hold on to water.</li>
+              <li><strong>Urea H</strong> helps retain moisture.</li>
+              <li><strong>Hibiscus seed extract (in the leave-in)</strong> a source of amino acids and vitamins.</li>
+            </ul>
+            <h4 class="pack__heading">Benefits</h4>
+            <ul class="pack__benefits">
+              <li>Hydrated curls that are easier to detangle</li>
+              <li>Less frizz</li>
+            </ul>
+            <fieldset class="pack__items">
+              <legend class="pack__heading">Your routine: choose your products</legend>
+              <ul>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="curl-shampoo" data-name="Intense Moisturizing cream shampoo" data-price="3500">
+                  <span class="item__body"><span class="item__step">Step 1</span><span class="item__name">Intense Moisturizing cream shampoo</span><span class="item__text">Use on wet hair as the first step, then rinse.</span></span>
+                  <span class="item__price">3,500 DZD</span>
+                </label>
+              </li>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="curl-mask" data-name="Intensive Moisturizer mask" data-price="4500">
+                  <span class="item__body"><span class="item__step">Step 2</span><span class="item__name">Intensive Moisturizer mask</span><span class="item__text">Apply to towel-dried hair for 10 minutes, then rinse.</span></span>
+                  <span class="item__price">4,500 DZD</span>
+                </label>
+              </li>
+              <li class="item">
+                <label class="item__label">
+                  <input class="item__check" type="checkbox" checked data-id="curl-leave-in" data-name="Long Lasting Intensive Moisturizer" data-price="3900">
+                  <span class="item__body"><span class="item__step">Step 3</span><span class="item__name">Long Lasting Intensive Moisturizer</span><span class="item__text">Leave-in: spread a little through towel-dried lengths.</span></span>
+                  <span class="item__price">3,900 DZD</span>
+                </label>
+              </li>
+              </ul>
+            </fieldset>
+            <div class="pack__buy">
+              <p class="pack__total" aria-live="polite">Total: <strong></strong></p>
+              <button class="btn btn--solid pack__add" type="button" disabled>Add to bag</button>
+            </div>
+          </div>
+        </article>
+        </div>
+        <p class="pack-note">Formulas can differ between countries. Check the ingredient list on the pack before use.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <img src="../assets/images/logo.jpg" alt="Pure Glow Cosmetics logo" width="180" height="180">
+        <p>Beauty essentials and discoveries, selected with care.</p>
+        <nav class="site-footer__social" aria-label="Social media">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.1 4.2 5 4.4"/></svg></a>
+        </nav>
+      </div>
+      <nav class="site-footer__col" aria-label="Explore">
+        <h2>Explore</h2>
+        <a href="skincare.html">Skincare</a>
+        <a href="makeup.html">Makeup</a>
+        <a href="haircare.html">Haircare</a>
+        <a href="../index.html#brands">Brands</a>
+      </nav>
+      <nav class="site-footer__col" id="contact" aria-label="Help">
+        <h2>Help</h2>
+        <!-- TODO: replace with your real contact email -->
+        <a href="mailto:hello@pureglow.example">Contact</a>
+        <a href="../index.html#store-info">Shipping</a>
+        <a href="../index.html#store-info">Returns</a>
+      </nav>
+    </div>
+    <p class="site-footer__legal container">© 2026 Pure Glow Cosmetics. All rights reserved.<br>Student project for learning web development. Nothing is for sale.</p>
+  </footer>
+
+  <dialog class="modal quiz" id="quiz" aria-labelledby="quiz-title">
+    <button class="modal__close" type="button" data-close aria-label="Close quiz">×</button>
+    <div id="quiz-body"></div>
+  </dialog>
+
+  <dialog class="modal bag" id="bag" aria-labelledby="bag-title">
+    <button class="modal__close" type="button" data-close aria-label="Close bag">×</button>
+    <h2 class="modal__title" id="bag-title" tabindex="-1">Your bag</h2>
+    <p id="bag-empty">Your bag is empty.</p>
+    <ul class="bag__list" id="bag-list"></ul>
+    <p class="bag__total" id="bag-total" hidden></p>
+  </dialog>
+
+  <p class="toast" id="toast" role="status"></p>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/haircare.js" defer></script>
+  <script src="../js/haircare-quis.js" defer></script>
+</body>
+</html>
