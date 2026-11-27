@@ -163,4 +163,10 @@ document.addEventListener("DOMContentLoaded", () => {
       startQuiz();
     });
   });
+
+  // The home page links here with ?quiz=1.
+  if (new URLSearchParams(window.location.search).get("quiz") === "1") {
+    quiz.showModal();
+    startQuiz();
+  }
 });
