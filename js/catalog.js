@@ -166,7 +166,7 @@ window.PureGlowHaircare = [
     description: "Loreal Scalp Advanced Anti-Oiliness haircare for oily hair.",
     price: 3500,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-oily-pack.webp",
+    imagePath: "assets/images/haircare/loreal-oily-pack.webp",
   },
   {
     id: "scalp-clay",
@@ -175,7 +175,7 @@ window.PureGlowHaircare = [
     description: "Loreal Scalp Advanced Anti-Oiliness haircare for oily hair.",
     price: 4500,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-oily-pack.webp",
+    imagePath: "assets/images/haircare/loreal-oily-pack.webp",
   },
   {
     id: "scalp-soother",
@@ -184,7 +184,7 @@ window.PureGlowHaircare = [
     description: "Loreal Scalp Advanced Anti-Oiliness haircare for oily hair.",
     price: 4000,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-oily-pack.webp",
+    imagePath: "assets/images/haircare/loreal-oily-pack.webp",
   },
   {
     id: "nutrifier-shampoo",
@@ -193,7 +193,7 @@ window.PureGlowHaircare = [
     description: "Loreal Nutrifier haircare for dry hair.",
     price: 3200,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-dry-pack.webp",
+    imagePath: "assets/images/haircare/loreal-dry-pack.webp",
   },
   {
     id: "nutrifier-mask",
@@ -202,7 +202,7 @@ window.PureGlowHaircare = [
     description: "Loreal Nutrifier haircare for dry hair.",
     price: 4200,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-dry-pack.webp",
+    imagePath: "assets/images/haircare/loreal-dry-pack.webp",
   },
   {
     id: "nutrifier-serum",
@@ -211,7 +211,7 @@ window.PureGlowHaircare = [
     description: "Loreal Nutrifier haircare for dry hair.",
     price: 4000,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-dry-pack.webp",
+    imagePath: "assets/images/haircare/loreal-dry-pack.webp",
   },
   {
     id: "repair-shampoo",
@@ -220,7 +220,7 @@ window.PureGlowHaircare = [
     description: "Loreal Absolut Repair Molecular haircare for damaged hair.",
     price: 3800,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-damaged-pack.webp",
+    imagePath: "assets/images/haircare/loreal-damaged-pack.webp",
   },
   {
     id: "repair-serum",
@@ -229,7 +229,7 @@ window.PureGlowHaircare = [
     description: "Loreal Absolut Repair Molecular haircare for damaged hair.",
     price: 5200,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-damaged-pack.webp",
+    imagePath: "assets/images/haircare/loreal-damaged-pack.webp",
   },
   {
     id: "repair-mask",
@@ -238,7 +238,7 @@ window.PureGlowHaircare = [
     description: "Loreal Absolut Repair Molecular haircare for damaged hair.",
     price: 4800,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-damaged-pack.webp",
+    imagePath: "assets/images/haircare/loreal-damaged-pack.webp",
   },
   {
     id: "curl-shampoo",
@@ -247,7 +247,7 @@ window.PureGlowHaircare = [
     description: "Loreal Curl Expression haircare for curly hair.",
     price: 3500,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-curly-pack.webp",
+    imagePath: "assets/images/haircare/loreal-curly-pack.webp",
   },
   {
     id: "curl-mask",
@@ -256,7 +256,7 @@ window.PureGlowHaircare = [
     description: "Loreal Curl Expression haircare for curly hair.",
     price: 4500,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-curly-pack.webp",
+    imagePath: "assets/images/haircare/loreal-curly-pack.webp",
   },
   {
     id: "curl-leave-in",
@@ -265,6 +265,6 @@ window.PureGlowHaircare = [
     description: "Loreal Curl Expression haircare for curly hair.",
     price: 3900,
     page: "pages/haircare.html",
-    imagePath: "assets/images/loreal-curly-pack.webp",
+    imagePath: "assets/images/haircare/loreal-curly-pack.webp",
   },
 ];
