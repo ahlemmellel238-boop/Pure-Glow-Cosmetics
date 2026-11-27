@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <title>
+      Skincare | Pure Glow Cosmetics
+    </title>
+    <meta content="Twelve skincare products from The Ordinary and Clarins, arranged by routine step. Take the two-question quiz or browse the full catalog." name="description"/>
+    <meta content="#5E1730" name="theme-color"/>
+    <link href="../assets/images/pg-logo-dark.svg" rel="icon" type="image/svg+xml"/>
+    <link href="../assets/images/pg-logo-dark.svg" rel="apple-touch-icon"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet"/>
+    <link href="../css/style.css" rel="stylesheet"/>
+    <link href="../css/skincare.css" rel="stylesheet"/>
+    <meta content="ready" name="pure-glow-quiz"/>
+  </head>
+  <body>
+    <div aria-hidden="true" class="scroll-progress">
+      <span class="scroll-progress__bar">
+      </span>
+    </div>
+    <div aria-label="Store announcements" class="announcement" role="region">
+      <p class="announcement__item is-active">
+        Beauty. Thoughtfully chosen.
+      </p>
+      <p class="announcement__item">
+        Beauty finds worth making your own.
+      </p>
+      <p class="announcement__item">
+        Skincare, makeup and haircare, brought together with intention.
+      </p>
+    </div>
+    <header class="site-header">
+      <a aria-label="Pure Glow Cosmetics, home" class="site-header__logo" href="../index.html">
+        <img alt="Pure Glow Cosmetics logo" height="70" src="../assets/images/pg-logo-dark.svg" width="70"/>
+      </a>
+      <nav aria-label="Main navigation" class="site-nav">
+        <a href="../index.html">
+          Home
+        </a>
+        <a aria-current="page" href="skincare.html">
+          Skincare
+        </a>
+        <a href="../index.html#makeup">
+          Makeup
+        </a>
+        <a href="../index.html#haircare">
+          Haircare
+        </a>
+        <a href="../index.html#brands">
+          Brands
+        </a>
+        <a href="../index.html#contact">
+          Contact
+        </a>
+      </nav>
+      <div class="site-header__actions">
+        <button aria-haspopup="dialog" aria-label="Search" class="icon-btn" data-search-open="" type="button">
+          <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7">
+            </circle>
+            <path d="M20 20l-4-4">
+            </path>
+          </svg>
+        </button>
+        <button aria-haspopup="dialog" aria-label="Shopping bag" class="icon-btn icon-btn--gold" data-bag-open="" type="button">
+          <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path d="M5 8h14l-1 12H6z">
+            </path>
+            <path d="M9 8a3 3 0 016 0">
+            </path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section aria-labelledby="skin-hero-title" class="skin-hero silk-hero">
+        <div aria-hidden="true" class="silk-hero__fabric">
+        </div>
+        <div class="container skin-hero__grid">
+          <div class="skin-hero__text">
+            <h1 class="skin-hero__title" id="skin-hero-title">
+              <span class="word skin-hero__first">
+                Skincare,
+              </span>
+              <span class="skin-hero__second">
+                <span class="word">
+                  step
+                </span>
+                <span class="word">
+                  by
+                </span>
+                <span class="word">
+                  step.
+                </span>
+              </span>
+            </h1>
+            <p class="skin-hero__lead">
+              Twelve products from The Ordinary and Clarins, arranged by routine step. Answer two questions for a suggested routine, or browse everything.
+            </p>
+            <div class="skin-hero__actions">
+              <button class="btn btn--gold" data-quiz-open="" type="button">
+                Find Your Routine — 2 Questions
+              </button>
+              <a class="btn btn--glass" href="#catalog">
+                Browse All 12 Products
+                <span aria-hidden="true">
+                  ↓
+                </span>
+              </a>
+            </div>
+          </div>
+          <div class="skin-hero__media">
+            <img alt="Editorial arrangement of The Ordinary and Clarins skincare products on small marble pedestals" fetchpriority="high" height="1065" src="../assets/images/editorial/skincare-hero-products.webp" width="1070"/>
+          </div>
+        </div>
+        <button aria-pressed="false" class="silk-hero__toggle" type="button">
+          Pause background motion
+        </button>
+      </section>
+      <section class="routine-overview" aria-labelledby="routine-title">
+        <h2 id="routine-title">Five steps. <em>Individual needs.</em></h2>
+        <p>Adapt your routine to what your skin requires.</p>
+        <ol class="routine-steps" role="list" aria-label="Routine order: tone and treat as needed; protect every morning">
+          <li>Cleanse</li>
+          <li>Tone</li>
+          <li>Treat</li>
+          <li>Hydrate</li>
+          <li>Protect</li>
+        </ol>
+      </section>
+      <section aria-labelledby="catalog-title" class="catalog" id="catalog">
+        <div class="container">
+          <div class="catalog__head reveal">
+            <h2 class="catalog__title" id="catalog-title" tabindex="-1">
+              All 12 products
+            </h2>
+            <p class="catalog__intro">
+              Filter by routine step or brand, or take the quiz for a suggested routine.
+            </p>
+          </div>
+          <div class="catalog__filters reveal">
+            <div aria-labelledby="step-filters-label" class="catalog__group" role="group">
+              <span class="catalog__group-label" id="step-filters-label">
+                Routine step
+              </span>
+              <div class="catalog__options" id="step-filters">
+              </div>
+            </div>
+            <div aria-labelledby="brand-filters-label" class="catalog__group" role="group">
+              <span class="catalog__group-label" id="brand-filters-label">
+                Brand
+              </span>
+              <div class="catalog__options" id="brand-filters">
+              </div>
+            </div>
+          </div>
+          <div class="catalog__banner" hidden="" id="rec-banner">
+            <div>
+              <p class="catalog__banner-title" id="rec-title">
+              </p>
+              <p class="catalog__banner-note" id="rec-note">
+              </p>
+            </div>
+            <div class="catalog__banner-actions">
+              <button class="btn btn--solid btn--small" id="reset-filters" type="button">
+                Reset / Show All
+              </button>
+              <button class="catalog__link" data-quiz-open="" type="button">
+                Retake the quiz
+              </button>
+            </div>
+          </div>
+          <p aria-live="polite" class="catalog__status" id="catalog-status">
+          </p>
+          <div class="catalog__grid" id="product-grid">
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div class="site-footer__brand">
+          <img alt="Pure Glow Cosmetics logo" height="180" src="../assets/images/pg-logo-dark.svg" width="180"/>
+          <p>
+            Beauty essentials and discoveries, selected with care.
+          </p>
+          <nav aria-label="Social media" class="site-footer__social">
+            <a aria-label="Instagram" href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank">
+              <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24">
+                <rect height="18" rx="5" width="18" x="3" y="3">
+                </rect>
+                <circle cx="12" cy="12" r="4">
+                </circle>
+                <circle cx="17.5" cy="6.5" fill="currentColor" r=".8" stroke="none">
+                </circle>
+              </svg>
+            </a>
+            <a aria-label="Facebook" href="https://www.facebook.com/" rel="noopener noreferrer" target="_blank">
+              <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z">
+                </path>
+              </svg>
+            </a>
+            <a aria-label="X" href="https://x.com/" rel="noopener noreferrer" target="_blank">
+              <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+                </path>
+              </svg>
+            </a>
+            <a aria-label="TikTok" href="https://www.tiktok.com/" rel="noopener noreferrer" target="_blank">
+              <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24">
+                <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5">
+                </path>
+                <path d="M14 3c.4 2.6 2.1 4.2 5 4.4">
+                </path>
+              </svg>
+            </a>
+          </nav>
+        </div>
+        <nav aria-label="Explore" class="site-footer__col">
+          <h2>
+            Explore
+          </h2>
+          <a href="skincare.html">
+            Skincare
+          </a>
+          <a href="../index.html#makeup">
+            Makeup
+          </a>
+          <a href="../index.html#haircare">
+            Haircare
+          </a>
+          <a href="../index.html#brands">
+            Brands
+          </a>
+        </nav>
+        <nav aria-label="Help" class="site-footer__col" id="contact">
+          <h2>
+            Help
+          </h2>
+          <a href="mailto:hello@pureglow.example">
+            Contact
+          </a>
+          <a href="../index.html#contact">
+            Shipping
+          </a>
+          <a href="../index.html#contact">
+            Returns
+          </a>
+        </nav>
+      </div>
+      <p class="site-footer__legal container">
+        © 2026 Pure Glow Cosmetics. All rights reserved.
+      </p>
+    </footer>
+    <dialog aria-labelledby="skin-quiz-title" class="skin-quiz" id="skin-quiz">
+      <button aria-label="Close quiz" class="skin-quiz__close" data-quiz-close="" type="button">
+        ×
+      </button>
+      <div class="skin-quiz__body" id="skin-quiz-body">
+      </div>
+    </dialog>
+    <script defer="" src="../js/quiz-router.js">
+    </script>
+    <script defer="" src="../js/catalog.js">
+    </script>
+    <script defer="" src="../js/search.js">
+    </script>
+    <script defer="" src="../js/main.js">
+    </script>
+    <script defer="" src="../js/skincare.js">
+    </script>
+    <script defer="" src="../js/bag.js">
+    </script>
+  </body>
+</html>
