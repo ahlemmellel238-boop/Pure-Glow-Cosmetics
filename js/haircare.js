@@ -1,102 +1,15 @@
 document.addEventListener("DOMContentLoaded", () => {
   const packs = [...document.querySelectorAll(".pack")];
   const filterButtons = [...document.querySelectorAll("[data-filter]")];
-  const bagDialog = document.getElementById("bag");
-  const bagList = document.getElementById("bag-list");
-  const bagEmpty = document.getElementById("bag-empty");
-  const bagTotal = document.getElementById("bag-total");
-  const bagCount = document.getElementById("bag-count");
-  const toast = document.getElementById("toast");
-  const storageKey = "pureglow-bag";
-  let toastTimer;
+  const formatPrice = (value) => `${new Intl.NumberFormat("en-DZ").format(value)} DA`;
 
-  const formatPrice = (value) => `${value.toLocaleString("en-US")} DZD`;
-
-  // Storage can be blocked (private mode), so the bag must also work without it.
-  const loadBag = () => {
-    try {
-      const saved = JSON.parse(localStorage.getItem(storageKey));
-      return Array.isArray(saved) ? saved : [];
-    } catch {
-      return [];
-    }
-  };
-  const saveBag = () => {
-    try {
-      localStorage.setItem(storageKey, JSON.stringify(bag));
-    } catch {
-      // The bag stays in memory until the page is closed.
-    }
-  };
-  let bag = loadBag();
-
-  const renderBag = () => {
-    const count = bag.reduce((sum, item) => sum + item.quantity, 0);
-    const total = bag.reduce((sum, item) => sum + item.price * item.quantity, 0);
-
-    bagCount.textContent = count;
-    bagCount.hidden = count === 0;
-    bagCount.parentElement.setAttribute("aria-label", `Shopping bag, ${count} items`);
-    bagEmpty.hidden = count > 0;
-    bagTotal.hidden = count === 0;
-    bagTotal.textContent = `Total: ${formatPrice(total)}`;
-
-    bagList.replaceChildren(...bag.map(createBagRow));
-  };
-
-  // Rows are rebuilt after every change, so keyboard focus is moved back to the control that was used.
-  const updateBag = (focusSelector) => {
-    saveBag();
-    renderBag();
-    const target = focusSelector && bagList.querySelector(focusSelector);
-    (target && !target.disabled ? target : document.getElementById("bag-title")).focus();
-  };
-
-  const createBagButton = (item, action, className, text, label, onClick) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = className;
-    button.textContent = text;
-    button.dataset.key = `${action}-${item.id}`;
-    button.setAttribute("aria-label", `${label} ${item.name}`);
-    button.addEventListener("click", onClick);
-    return button;
-  };
-
-  const createBagRow = (item) => {
-    const row = document.createElement("li");
-    row.className = "bag__row";
-    const name = document.createElement("span");
-    name.className = "bag__name";
-    name.textContent = `${item.name} (${formatPrice(item.price * item.quantity)})`;
-
-    const changeQuantity = (step, action) => () => {
-      item.quantity += step;
-      updateBag(`[data-key="${action}-${item.id}"]`);
-    };
-    const less = createBagButton(item, "less", "bag__step", "−", "Remove one", changeQuantity(-1, "less"));
-    less.disabled = item.quantity === 1;
-    const quantity = document.createElement("span");
-    quantity.textContent = item.quantity;
-    const more = createBagButton(item, "more", "bag__step", "+", "Add one more", changeQuantity(1, "more"));
-    const remove = createBagButton(item, "remove", "quiz__link", "Remove", "Remove", () => {
-      bag = bag.filter((entry) => entry.id !== item.id);
-      updateBag();
-    });
-
-    const controls = document.createElement("span");
-    controls.className = "bag__controls";
-    controls.append(less, quantity, more, remove);
-    row.append(name, controls);
-    return row;
-  };
-
-  const showToast = (message) => {
-    toast.textContent = message;
-    toast.classList.add("is-visible");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 3000);
-  };
+  // catalog.js is the single place to change a price.
+  document.querySelectorAll(".item__check").forEach((check) => {
+    const product = (window.PureGlowHaircare || []).find((entry) => entry.id === check.dataset.id);
+    if (!product) return;
+    check.dataset.price = product.price;
+    check.closest(".item__label").querySelector(".item__price").textContent = formatPrice(product.price);
+  });
 
   packs.forEach((pack) => {
     const checks = [...pack.querySelectorAll(".item__check")];
@@ -117,15 +30,9 @@ document.addEventListener("DOMContentLoaded", () => {
     checks.forEach((check) => check.addEventListener("change", updatePack));
 
     addButton.addEventListener("click", () => {
-      const chosen = selected();
-      chosen.forEach(({ dataset }) => {
-        const existing = bag.find((item) => item.id === dataset.id);
-        if (existing) existing.quantity += 1;
-        else bag.push({ id: dataset.id, name: dataset.name, price: Number(dataset.price), quantity: 1 });
+      selected().forEach(({ dataset }) => {
+        window.PureGlowBag.add({ id: dataset.id, name: dataset.name, price: Number(dataset.price) });
       });
-      saveBag();
-      renderBag();
-      showToast(`${chosen.length} ${chosen.length === 1 ? "product" : "products"} added to your bag`);
     });
 
     updatePack();
@@ -166,9 +73,8 @@ document.addEventListener("DOMContentLoaded", () => {
     button.addEventListener("click", () => showPacks(button.dataset.filter));
   });
 
-  document.querySelector("[data-bag-open]").addEventListener("click", () => bagDialog.showModal());
-
-  document.querySelectorAll("dialog").forEach((dialog) => {
+  // Only this page's dialogs: the shared bag and search close themselves.
+  document.querySelectorAll("dialog.modal").forEach((dialog) => {
     dialog.querySelector("[data-close]").addEventListener("click", () => dialog.close());
     dialog.addEventListener("click", (event) => {
       // A click on the backdrop lands on the dialog itself, outside its box.
@@ -195,5 +101,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  renderBag();
+  // A search result opens this page with ?product=id: show that product.
+  const requested = new URLSearchParams(window.location.search).get("product");
+  const found = [...document.querySelectorAll(".item__check")].find((check) => check.dataset.id === requested);
+  if (found) {
+    showPacks(found.closest(".pack").dataset.type);
+    found.closest(".item__label").classList.add("is-found");
+    found.focus({ preventScroll: true });
+    found.scrollIntoView({ block: "center" });
+  }
 });
