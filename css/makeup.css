@@ -1,0 +1,1796 @@
+
+/* ===================================
+   PURE GLOW - MAKEUP PAGE
+   =================================== */
+
+/* 1. Color palette */
+
+:root {
+    --mk-burgundy: #3d1020;
+    --mk-wine: #702f45;
+    --mk-gold: #c6a36a;
+    --mk-cream: #faf6f1;
+    --mk-pink: #ead5d9;
+    --mk-text: #71565e;
+}
+
+/* 2. Hero section */
+
+.makeup-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 580px;
+    background: var(--mk-cream);
+    overflow: hidden;
+}
+
+.makeup-hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 70px 9%;
+}
+
+.makeup-eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #98723d;
+    text-transform: uppercase;
+}
+
+.makeup-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(45px, 5vw, 80px);
+    font-weight: 500;
+    line-height: 1.12;
+    color: var(--mk-burgundy);
+    margin: 24px 0;
+}
+
+.makeup-hero p {
+    color: var(--mk-text);
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 450px;
+    margin-bottom: 32px;
+}
+
+.makeup-hero-image {
+    position: relative;
+    min-height: 580px;
+    overflow: hidden;
+}
+
+.makeup-hero-image img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    transition: transform 0.8s ease;
+}
+
+.makeup-hero-image:hover img {
+    transform: scale(1.04);
+}
+
+/* 3. Buttons */
+
+.makeup-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.makeup-btn,
+.makeup-btn-outline {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 25px;
+    border: 1px solid var(--mk-burgundy);
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.makeup-btn {
+    background: var(--mk-burgundy);
+    color: white;
+}
+
+.makeup-btn:hover {
+    background: var(--mk-wine);
+    border-color: var(--mk-wine);
+    transform: translateY(-3px);
+}
+
+.makeup-btn-outline {
+    background: transparent;
+    color: var(--mk-burgundy);
+}
+
+.makeup-btn-outline:hover {
+    background: var(--mk-burgundy);
+    color: white;
+}
+
+/* 4. Categories */
+
+.makeup-categories {
+    padding: 75px 5%;
+    text-align: center;
+    background: white;
+}
+
+.makeup-categories h2,
+.makeup-catalog h2,
+.makeup-quiz-banner h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    color: var(--mk-burgundy);
+    margin: 15px 0 30px;
+}
+
+.makeup-category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.makeup-categories .category-btn {
+    padding: 13px 30px;
+    border: 1px solid #dccbd0;
+    border-radius: 50px;
+    background: white;
+    color: var(--mk-burgundy);
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.makeup-categories .category-btn:hover,
+.makeup-categories .category-btn.active {
+    background: var(--mk-burgundy);
+    border-color: var(--mk-burgundy);
+    color: white;
+}
+
+/* 5. Product collection */
+
+.makeup-catalog {
+    background: var(--mk-cream);
+    padding: 80px 6%;
+    text-align: center;
+    scroll-margin-top: 140px;
+}
+
+.makeup-filters {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 35px 0 20px;
+}
+
+.makeup-filters input,
+.makeup-filters select {
+    padding: 15px 20px;
+    background: white;
+    border: 1px solid #dfd1d2;
+    border-radius: 4px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    color: var(--mk-burgundy);
+}
+
+.makeup-filters input {
+    width: 340px;
+    max-width: 100%;
+}
+
+.makeup-filters input:focus,
+.makeup-filters select:focus {
+    outline: 2px solid var(--mk-gold);
+    outline-offset: 2px;
+}
+
+#product-count {
+    text-align: left;
+    font-size: 13px;
+    color: var(--mk-text);
+    margin-bottom: 25px;
+}
+
+.makeup-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* 6. Product cards */
+
+.makeup-product-card {
+    background: white;
+    border: 1px solid #eee3df;
+    text-align: left;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+
+.makeup-product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(61, 16, 32, 0.10);
+}
+
+.makeup-product-image {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    background: #f0e7e2;
+    overflow: hidden;
+}
+
+.makeup-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.makeup-product-card:hover img {
+    transform: scale(1.06);
+}
+
+.makeup-product-info {
+    padding: 22px;
+}
+
+.makeup-product-brand {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #98723d;
+}
+
+.makeup-product-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    color: var(--mk-burgundy);
+    margin: 10px 0;
+}
+
+.makeup-price {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--mk-burgundy);
+}
+
+.makeup-add-to-bag {
+    width: 100%;
+    margin-top: 15px;
+    padding: 13px;
+    background: var(--mk-burgundy);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.makeup-add-to-bag:hover {
+    background: var(--mk-wine);
+}
+
+/* 7. Beauty quiz banner */
+
+.makeup-quiz-banner {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(
+        135deg,
+        #3d1020,
+        #702f45
+    );
+    color: white;
+}
+
+.makeup-quiz-banner .makeup-eyebrow {
+    color: #e2c394;
+}
+
+.makeup-quiz-banner h2 {
+    color: white;
+    font-size: clamp(35px, 5vw, 60px);
+}
+
+.makeup-quiz-banner p {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    color: #f1dfe5;
+    line-height: 1.8;
+}
+
+.makeup-quiz-banner .makeup-btn {
+    background: var(--mk-gold);
+    border-color: var(--mk-gold);
+    color: var(--mk-burgundy);
+}
+
+/* 8. Quiz modal */
+
+.makeup-quiz {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(550px, 90%);
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 40px;
+    border: none;
+    border-radius: 12px;
+    background: var(--mk-cream);
+    color: var(--mk-burgundy);
+    box-shadow: 0 20px 80px #0003;
+}
+
+.makeup-quiz::backdrop {
+    background: rgba(30, 5, 15, 0.65);
+    backdrop-filter: blur(5px);
+}
+
+.quiz-close {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    cursor: pointer;
+    color: var(--mk-burgundy);
+}
+
+/* 9. Footer */
+
+.makeup-footer {
+    text-align: center;
+    padding: 55px 20px;
+    background: #290b16;
+    color: #ead5d9;
+}
+
+.makeup-footer h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--mk-gold);
+    font-weight: 500;
+}
+
+.makeup-footer p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* 10. Responsive design */
+
+@media (max-width: 1000px) {
+    .makeup-product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .makeup-hero-content {
+        padding: 45px 7%;
+    }
+}
+
+@media (max-width: 768px) {
+    .makeup-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .makeup-hero-content {
+        padding: 60px 25px;
+    }
+
+    .makeup-hero-image {
+        min-height: 420px;
+    }
+
+    .makeup-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .makeup-filters input,
+    .makeup-filters select {
+        width: 100%;
+    }
+
+    .makeup-categories,
+    .makeup-catalog {
+        padding: 50px 20px;
+    }
+}
+
+@media (max-width: 420px) {
+    .makeup-product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .makeup-hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+}
+
+
+/* ===================================
+   MAKEUP INTERACTIVE FEATURES
+   =================================== */
+
+/* Favorite button */
+
+.makeup-favorite {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: var(--mk-burgundy);
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: 0 3px 15px #0001;
+    transition: all 0.3s ease;
+}
+
+.makeup-favorite:hover {
+    transform: scale(1.1);
+}
+
+.makeup-favorite.liked {
+    background: var(--mk-burgundy);
+    color: white;
+}
+
+/* Shade selector */
+
+.makeup-shades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 12px 0;
+}
+
+.makeup-shade {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 2px solid white;
+    background: var(--shade-color);
+    box-shadow: 0 0 0 1px #ddd;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.makeup-shade:hover {
+    transform: scale(1.15);
+}
+
+.makeup-shade.selected {
+    box-shadow: 0 0 0 2px var(--mk-burgundy);
+}
+
+.makeup-shade-name {
+    font-size: 12px;
+    color: var(--mk-text);
+}
+
+/* Consistent product card layout */
+
+.makeup-product-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.makeup-product-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.makeup-product-info h3 {
+    min-height: 52px;
+}
+
+.makeup-add-to-bag {
+    margin-top: auto;
+}
+
+/* Quiz design */
+
+.makeup-quiz h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.quiz-subtitle {
+    color: var(--mk-text);
+    margin-bottom: 25px;
+}
+
+#quiz-content label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 18px 0 8px;
+}
+
+#quiz-content select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddc9cd;
+    border-radius: 5px;
+    background: white;
+    color: var(--mk-burgundy);
+    font-family: "DM Sans", sans-serif;
+}
+
+#quiz-content .makeup-btn {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.quiz-results {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.quiz-result-item {
+    background: white;
+    padding: 16px;
+    border-left: 3px solid var(--mk-gold);
+}
+
+.quiz-result-item p {
+    font-size: 13px;
+    color: var(--mk-text);
+    margin-bottom: 0;
+}
+
+.makeup-quiz {
+    box-sizing: border-box;
+}
+
+/* Final product card refinement */
+
+.makeup-product-image {
+    aspect-ratio: 4 / 5;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.makeup-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.makeup-product-card {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.makeup-product-info {
+    padding: 20px;
+}
+
+.makeup-product-info h3 {
+    font-size: 20px;
+    line-height: 1.4;
+    min-height: 56px;
+    margin: 10px 0;
+}
+
+.makeup-price {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.makeup-product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(61, 16, 32, 0.12);
+}
+
+
+
+/* ===================================
+   DISCOVER OUR BRANDS
+   =================================== */
+
+.makeup-brands {
+    padding: 85px 6%;
+    background: #faf6f1;
+    text-align: center;
+}
+
+.makeup-brands h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 500;
+    color: var(--mk-burgundy);
+    margin: 15px 0;
+}
+
+.makeup-brands-subtitle {
+    color: var(--mk-text);
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.makeup-brands-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* Brand cards */
+
+.makeup-brand-card {
+    position: relative;
+    height: 530px;
+    overflow: hidden;
+    background: #702f45;
+    text-align: left;
+}
+
+.makeup-brand-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    transition: transform 0.8s ease;
+}
+
+.makeup-brand-card:hover img {
+    transform: scale(1.07);
+}
+
+/* Dark gradient over images */
+
+.makeup-brand-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(35, 10, 20, 0.85),
+        rgba(35, 10, 20, 0.15) 65%,
+        transparent
+    );
+    pointer-events: none;
+}
+
+/* Text over images */
+
+.makeup-brand-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 35px;
+    z-index: 2;
+    color: white;
+}
+
+.makeup-brand-overlay span {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #f1d7b0;
+}
+
+.makeup-brand-overlay h3 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 5vw, 65px);
+    font-weight: 500;
+    margin: 12px 0;
+    color: white;
+}
+
+.makeup-brand-overlay p {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #f5e9e9;
+}
+
+/* Explore button */
+
+.makeup-brand-btn {
+    padding: 15px 24px;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.makeup-brand-btn:hover {
+    background: white;
+    color: var(--mk-burgundy);
+}
+
+/* Mobile version */
+
+@media (max-width: 768px) {
+
+    .makeup-brands {
+        padding: 55px 20px;
+    }
+
+    .makeup-brands-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .makeup-brand-card {
+        height: 450px;
+    }
+
+    .makeup-brand-overlay {
+        padding: 25px;
+    }
+}
+
+
+
+/* ===================================
+   BEAUTY IN MOTION
+   =================================== */
+
+.makeup-motion {
+    position: relative;
+    height: 650px;
+    background: #10090d;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.makeup-motion-video {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 65%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.makeup-motion::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        #10090d 10%,
+        rgba(16, 9, 13, 0.9) 30%,
+        transparent 75%
+    );
+    pointer-events: none;
+}
+
+.makeup-motion-content {
+    position: relative;
+    z-index: 2;
+    padding: 60px 7%;
+    max-width: 650px;
+    color: white;
+}
+
+.makeup-motion-content span {
+    color: #e4a4ba;
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+.makeup-motion-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5vw, 72px);
+    font-weight: 500;
+    line-height: 1.15;
+    color: #f5d8e2;
+    margin: 25px 0;
+}
+
+.makeup-motion-content p {
+    color: #d6b5c0;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .makeup-motion {
+        height: auto;
+        flex-direction: column;
+    }
+
+    .makeup-motion-video {
+        position: relative;
+        width: 100%;
+        height: 380px;
+    }
+
+    .makeup-motion::after {
+        display: none;
+    }
+
+    .makeup-motion-content {
+        padding: 40px 25px;
+        text-align: center;
+    }
+}
+
+/* ===================================
+   THE ART OF MAKEUP
+   =================================== */
+
+.makeup-films {
+    padding: 90px 6%;
+    background: #faf6f1;
+    text-align: center;
+}
+
+.makeup-films h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(35px, 5vw, 60px);
+    font-weight: 500;
+    color: #3d1020;
+    margin: 15px 0;
+}
+
+.makeup-films-subtitle {
+    color: #71565e;
+    font-size: 17px;
+    margin-bottom: 45px;
+}
+
+/* Two video cards */
+
+.makeup-films-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.makeup-film {
+    background: #ffffff;
+    overflow: hidden;
+    border: 1px solid #eadfda;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.makeup-film:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(61, 16, 32, 0.12);
+}
+
+/* Video container */
+
+.makeup-film-media {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #10090d;
+}
+
+.makeup-film-media video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Brand label */
+
+.makeup-film-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    padding: 10px 18px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #3d1020;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* Text */
+
+.makeup-film-info {
+    padding: 30px 20px;
+}
+
+.makeup-film-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: 500;
+    color: #3d1020;
+    margin-bottom: 12px;
+}
+
+.makeup-film-info p {
+    color: #71565e;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+.makeup-film-btn {
+    background: #3d1020;
+    color: white;
+    border: 1px solid #3d1020;
+    padding: 14px 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.makeup-film-btn:hover {
+    background: transparent;
+    color: #3d1020;
+}
+
+/* Responsive mobile */
+
+@media (max-width: 768px) {
+
+    .makeup-films {
+        padding: 55px 20px;
+    }
+
+    .makeup-films-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .makeup-film-info h3 {
+        font-size: 27px;
+    }
+}
+
+
+
+/* ======================================
+   PURE GLOW - LUXURY SHOPPING BAG
+   ====================================== */
+
+dialog.makeup-luxury-bag {
+    position: fixed;
+    inset: 0 0 0 auto;
+    margin: 0;
+    width: min(520px, 100vw);
+    max-width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    box-sizing: border-box;
+    padding: 28px;
+    border: none;
+    border-left: 1px solid #c9a66b;
+    border-radius: 0;
+    background: #160c13;
+    color: #f2d5df;
+    overflow-y: auto;
+}
+
+.makeup-luxury-bag[open] {
+    animation: luxuryBagSlide 0.35s ease;
+}
+
+.makeup-luxury-bag::backdrop {
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+}
+
+@keyframes luxuryBagSlide {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* Header */
+
+.makeup-luxury-bag .bag-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #785763;
+}
+
+.makeup-luxury-bag .bag-head h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    color: #f2d5df;
+}
+
+.makeup-luxury-bag .bag-close {
+    background: transparent;
+    border: 1px solid #785763;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    color: #c9a66b;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.makeup-luxury-bag .bag-status {
+    color: #c9a66b;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+/* Product cards */
+
+.makeup-luxury-bag .bag-item {
+    display: grid;
+    grid-template-columns: 20px 85px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    padding: 18px 12px;
+    margin-bottom: 15px;
+    background: #28141f;
+    border: 1px solid #785763;
+    border-radius: 10px;
+}
+
+.luxury-bag-image {
+    width: 85px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 5px;
+    grid-row: span 3;
+}
+
+.luxury-bag-check {
+    accent-color: #c9a66b;
+    width: 17px;
+    height: 17px;
+    grid-row: span 3;
+    cursor: pointer;
+}
+
+.makeup-luxury-bag .bag-item strong {
+    color: #f2d5df;
+    font-size: 15px;
+}
+
+.makeup-luxury-bag .bag-item p {
+    color: #c9a66b;
+    font-weight: bold;
+}
+
+.makeup-luxury-bag .bag-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    grid-column: 3;
+}
+
+.makeup-luxury-bag .bag-controls button {
+    background: transparent;
+    border: 1px solid #785763;
+    border-radius: 5px;
+    color: #f2d5df;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.makeup-luxury-bag .bag-controls button:hover {
+    border-color: #c9a66b;
+    color: #c9a66b;
+}
+
+/* Order summary */
+
+.makeup-luxury-bag .bag-total {
+    margin-top: 25px;
+    padding: 22px;
+    background: #28141f;
+    border: 1px solid #785763;
+    border-radius: 10px;
+}
+
+.makeup-luxury-bag .bag-total h3 {
+    font-family: "Playfair Display", serif;
+    color: #f2d5df;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.luxury-total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #bba0ad;
+}
+
+.luxury-grand-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #785763;
+    padding: 22px 0;
+    font-size: 20px;
+    color: #c9a66b;
+}
+
+.luxury-checkout {
+    width: 100%;
+    padding: 17px;
+    background: #c9a66b;
+    color: #160c13;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.luxury-checkout:hover {
+    background: #e5c894;
+}
+
+.luxury-checkout:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.luxury-continue {
+    width: 100%;
+    padding: 15px;
+    margin-top: 12px;
+    background: transparent;
+    border: 1px solid #785763;
+    border-radius: 6px;
+    color: #f2d5df;
+    cursor: pointer;
+}
+
+.makeup-luxury-bag .bag-note {
+    text-align: center;
+    font-size: 11px;
+    color: #bba0ad;
+    margin-top: 25px;
+}
+
+@media (max-width: 480px) {
+    dialog.makeup-luxury-bag {
+        padding: 15px;
+    }
+
+    .makeup-luxury-bag .bag-item {
+        grid-template-columns: 18px 65px minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .luxury-bag-image {
+        width: 65px;
+        height: 90px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .makeup-luxury-bag[open] {
+        animation: none;
+    }
+}
+
+
+
+/* ======================================
+   PRODUCT DETAILS - DARK LUXURY
+====================================== */
+
+.makeup-view-details {
+    display: block;
+    background: transparent;
+    border: none;
+    color: #967442;
+    padding: 10px 0;
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.makeup-view-details:hover {
+    color: #481326;
+    text-decoration: underline;
+}
+
+.makeup-details-dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 92%;
+    max-width: 1150px;
+    max-height: 92vh;
+    overflow-y: auto;
+    padding: 40px;
+    box-sizing: border-box;
+    background: #190e16;
+    color: #f3dce4;
+    border: 1px solid #b89a65;
+    border-radius: 12px;
+}
+
+.makeup-details-dialog[open] {
+    animation: detailsAppear 0.4s ease;
+}
+
+.makeup-details-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(7px);
+}
+
+@keyframes detailsAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details-close {
+    position: sticky;
+    top: 0;
+    float: right;
+    z-index: 10;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #b89a65;
+    border-radius: 50%;
+    background: #190e16;
+    color: #f3dce4;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.details-layout {
+    clear: both;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: start;
+    padding-top: 15px;
+}
+
+.details-visual img {
+    width: 100%;
+    height: 540px;
+    object-fit: contain;
+    background: #281923;
+    border-radius: 5px;
+}
+
+.details-brand,
+.details-ritual span {
+    color: #c9a66b;
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.details-info h2,
+.details-ritual h2 {
+    color: #f3dce4;
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: normal;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.details-info p {
+    color: #d3b8c3;
+    line-height: 1.8;
+}
+
+.details-info .details-price {
+    color: #c9a66b;
+    font-size: 25px;
+}
+
+.details-divider {
+    height: 1px;
+    background: #583442;
+    margin: 25px 0;
+}
+
+.details-shades {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0 30px;
+}
+
+.details-swatch {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.details-swatch.active {
+    outline: 2px solid #c9a66b;
+    outline-offset: 4px;
+}
+
+.details-swatch:hover {
+    transform: scale(1.1);
+}
+
+.details-quantity {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.details-quantity button {
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid #9c7686;
+    color: #f3dce4;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.details-add {
+    width: 100%;
+    padding: 18px;
+    border: none;
+    background: #c9a66b;
+    color: #190e16;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: background 0.3s;
+}
+
+.details-add:hover {
+    background: #e5c991;
+}
+
+.details-info details {
+    padding: 18px 0;
+    border-bottom: 1px solid #583442;
+}
+
+.details-info summary {
+    cursor: pointer;
+    color: #f3dce4;
+}
+
+.details-ritual {
+    text-align: center;
+    margin-top: 60px;
+    padding: 45px 20px;
+    background: #10090e;
+}
+
+.details-ritual video {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    max-height: 550px;
+    object-fit: contain;
+    margin: 25px auto;
+}
+
+.details-ritual p {
+    color: #d3b8c3;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+
+    .makeup-details-dialog {
+        padding: 20px;
+    }
+
+    .details-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .details-visual img {
+        height: 350px;
+    }
+
+    .details-info h2,
+    .details-ritual h2 {
+        font-size: 30px;
+    }
+}
+
+
+/* ==========================================
+   PURE GLOW - CINEMATIC SCROLL EXPERIENCE
+========================================== */
+
+.makeup-cinematic-page {
+    --cinematic-blur: 0px;
+    --cinematic-darkness: 0.15;
+    --cinematic-scale: 1;
+
+    background: #160c13;
+    isolation: isolate;
+}
+
+/* Fixed video background */
+
+.makeup-cinematic-background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    background: #160c13;
+    pointer-events: none;
+}
+
+#cinematic-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 35%;
+
+    filter: blur(var(--cinematic-blur));
+    transform: scale(var(--cinematic-scale));
+
+    transition: filter 0.15s linear,
+                transform 0.15s linear;
+}
+
+/* Progressive dark overlay */
+
+.cinematic-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(15, 5, 12, 0.88),
+        rgba(15, 5, 12, 0.30) 55%,
+        transparent
+    );
+}
+
+.cinematic-overlay::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #160c13;
+    opacity: var(--cinematic-darkness);
+}
+
+/* Keep page content above the video */
+
+.makeup-cinematic-page main {
+    position: relative;
+    background: transparent;
+}
+
+/* Cinematic Hero */
+
+.makeup-cinematic-page .makeup-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    min-height: 90vh;
+    min-height: 90svh;
+
+    background: transparent;
+    overflow: hidden;
+}
+
+.makeup-cinematic-page .makeup-hero-content {
+    width: min(680px, 100%);
+    box-sizing: border-box;
+    padding: 80px 7vw 110px;
+}
+
+.makeup-cinematic-page .makeup-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(55px, 7vw, 105px);
+    font-weight: 500;
+    line-height: 1.05;
+    color: #fff4f0;
+
+    text-shadow: 0 5px 35px #0005;
+}
+
+.makeup-cinematic-page .makeup-hero p {
+    color: #e9d5dd;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.makeup-cinematic-page .makeup-eyebrow {
+    color: #e3c28b;
+    letter-spacing: 5px;
+}
+
+/* Luxury buttons */
+
+.makeup-cinematic-page .makeup-hero .makeup-btn {
+    background: #c9a66b;
+    border-color: #c9a66b;
+    color: #190e16;
+}
+
+.makeup-cinematic-page .makeup-hero .makeup-btn:hover {
+    background: #f0d3a0;
+    border-color: #f0d3a0;
+}
+
+.makeup-cinematic-page .makeup-hero .makeup-btn-outline {
+    background: transparent;
+    border-color: #f1dce5;
+    color: #f1dce5;
+}
+
+.makeup-cinematic-page .makeup-hero .makeup-btn-outline:hover {
+    background: #f1dce5;
+    color: #190e16;
+}
+
+/* Animated introduction */
+
+.makeup-hero-content > * {
+    animation: cinematicReveal 1.2s ease both;
+}
+
+.makeup-hero-content h1 {
+    animation-delay: 0.2s;
+}
+
+.makeup-hero-content p {
+    animation-delay: 0.4s;
+}
+
+.makeup-hero-actions {
+    animation-delay: 0.6s;
+}
+
+@keyframes cinematicReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Scroll indicator */
+
+.cinematic-scroll-indicator {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.cinematic-scroll-indicator span {
+    color: #f0d3a0;
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.cinematic-scroll-line {
+    width: 1px;
+    height: 40px;
+    margin: 15px auto 0;
+    background: #c9a66b;
+    animation: cinematicScroll 1.8s infinite;
+}
+
+@keyframes cinematicScroll {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scaleY(0.6);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scaleY(1);
+    }
+}
+
+/* Transparent sections */
+
+.makeup-cinematic-page .makeup-categories,
+.makeup-cinematic-page .makeup-brands,
+.makeup-cinematic-page .makeup-catalog,
+.makeup-cinematic-page .makeup-films {
+    background: rgba(22, 12, 19, 0.25);
+}
+
+.makeup-cinematic-page .makeup-categories h2,
+.makeup-cinematic-page .makeup-brands h2,
+.makeup-cinematic-page .makeup-catalog h2,
+.makeup-cinematic-page .makeup-films h2 {
+    color: #fff0f5;
+}
+
+.makeup-cinematic-page .makeup-brands-subtitle,
+.makeup-cinematic-page .makeup-films-subtitle,
+.makeup-cinematic-page #product-count {
+    color: #e5cbd6;
+}
+
+/* Glassmorphism category buttons */
+
+.makeup-cinematic-page .category-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid #c9a66b;
+    color: #f4e0e8;
+    backdrop-filter: blur(8px);
+}
+
+.makeup-cinematic-page .category-btn:hover,
+.makeup-cinematic-page .category-btn.active {
+    background: #c9a66b;
+    border-color: #c9a66b;
+    color: #190e16;
+}
+
+/* Luxury glass product cards */
+
+.makeup-cinematic-page .makeup-product-card {
+    background: rgba(40, 20, 31, 0.88);
+    border: 1px solid rgba(201, 166, 107, 0.4);
+    border-radius: 12px;
+    backdrop-filter: blur(12px);
+}
+
+.makeup-cinematic-page .makeup-product-card:hover {
+    border-color: #c9a66b;
+    box-shadow: 0 15px 40px #0005;
+}
+
+.makeup-cinematic-page .makeup-product-info h3,
+.makeup-cinematic-page .makeup-price {
+    color: #f4e0e8;
+}
+
+.makeup-cinematic-page .makeup-product-brand,
+.makeup-cinematic-page .makeup-view-details {
+    color: #c9a66b;
+}
+
+.makeup-cinematic-page .makeup-view-details:hover {
+    color: #f0d3a0;
+}
+
+.makeup-cinematic-page .makeup-shade-name {
+    color: #e2c7d2;
+}
+
+.makeup-cinematic-page .makeup-add-to-bag {
+    background: #c9a66b;
+    color: #190e16;
+}
+
+.makeup-cinematic-page .makeup-add-to-bag:hover {
+    background: #f0d3a0;
+}
+
+/* Transparent quiz banner */
+
+.makeup-cinematic-page .makeup-quiz-banner {
+    background: rgba(40, 15, 28, 0.55);
+}
+
+/* Pause control */
+
+#cinematic-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 5;
+
+    padding: 10px 16px;
+    background: #160c13cc;
+    border: 1px solid #c9a66b;
+    border-radius: 30px;
+
+    color: #f4e0e8;
+    cursor: pointer;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+
+    #cinematic-video {
+        object-position: center;
+    }
+
+    .cinematic-overlay {
+        background: linear-gradient(
+            to top,
+            rgba(15, 5, 12, 0.95),
+            rgba(15, 5, 12, 0.05) 85%
+        );
+    }
+
+    .makeup-cinematic-page .makeup-hero {
+        align-items: flex-end;
+        min-height: 85svh;
+    }
+
+    .makeup-cinematic-page .makeup-hero-content {
+        padding: 40px 25px 110px;
+    }
+
+    .makeup-cinematic-page .makeup-hero h1 {
+        font-size: 55px;
+    }
+
+    .makeup-cinematic-page .makeup-hero p {
+        font-size: 15px;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .makeup-hero-content > *,
+    .cinematic-scroll-line {
+        animation: none;
+    }
+
+    #cinematic-video {
+        transition: none;
+    }
+}

@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Makeup | Pure Glow Cosmetics</title>
+
+    <link rel="icon" href="../assets/images/pg-logo-dark.svg">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/makeup.css">
+</head>
+
+
+<body class="makeup-cinematic-page">
+
+    <!-- Cinematic background -->
+    <div class="makeup-cinematic-background">
+
+        <video id="cinematic-video"
+               autoplay
+               muted
+               loop
+               playsinline
+               aria-hidden="true"
+               poster="../assets/images/editorial/makeup-editorial.webp">
+
+            <source
+                src="../assets/images/makeup/makeup-hero.mp4"
+                type="video/mp4">
+
+        </video>
+
+        <div class="cinematic-overlay"></div>
+
+    </div>
+
+    <button type="button"
+            id="cinematic-toggle"
+            aria-label="Pause background video">
+        Pause
+    </button>
+
+
+    <!-- Announcement -->
+    <div class="announcement">
+        <p class="announcement__item is-active">
+            Beauty. Thoughtfully chosen.
+        </p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="site-header">
+
+        <a class="site-header__logo" href="../index.html">
+            <img src="../assets/images/pg-logo-dark.svg"
+                 alt="Pure Glow Cosmetics" width="70">
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="skincare.html">Skincare</a>
+            <a href="makeup.html" aria-current="page">Makeup</a>
+            <a href="haircare.html">Haircare</a>
+            <a href="../index.html#brands">Brands</a>
+            <a href="../index.html#contact">Contact</a>
+        </nav>
+
+        <div class="site-header__actions">
+            <button class="icon-btn" data-search-open
+                    aria-label="Search" type="button">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.5">
+                    <circle cx="11" cy="11" r="7"/>
+                    <path d="M20 20l-4-4"/>
+                </svg>
+            </button>
+
+            <button class="icon-btn icon-btn--gold" data-bag-open
+                    aria-label="Shopping bag" type="button">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.5">
+                    <path d="M5 8h14l-1 12H6z"/>
+                    <path d="M9 8a3 3 0 016 0"/>
+                </svg>
+            </button>
+        </div>
+
+    </header>
+
+    <main>
+
+
+<!-- Cinematic Hero Section -->
+
+<section class="makeup-hero">
+
+    <div class="makeup-hero-content">
+
+        <span class="makeup-eyebrow">
+            THE MAKEUP EDIT
+        </span>
+
+        <h1>
+            Beauty<br>
+            without limits.
+        </h1>
+
+        <p>
+            Discover your shades.
+            Express your beauty.
+            Create your signature look.
+        </p>
+
+        <div class="makeup-hero-actions">
+
+            <a href="#makeup-catalog"
+               class="makeup-btn">
+                Explore Collection
+            </a>
+
+            <button class="makeup-btn-outline"
+                    id="open-quiz"
+                    type="button">
+                Find Your Perfect Match
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="cinematic-scroll-indicator">
+        <span>SCROLL TO DISCOVER</span>
+        <div class="cinematic-scroll-line"></div>
+    </div>
+
+</section>
+
+
+        <!-- Categories -->
+        <section class="makeup-categories">
+
+
+
+<!-- Beauty in Motion -->
+
+<section class="makeup-motion">
+
+<video class="makeup-motion-video"
+       src="../assets/images/makeup/rhode-motion.mp4"
+       autoplay
+       muted
+       loop
+       playsinline
+       controls>
+</video>
+
+    <div class="makeup-motion-content">
+
+        <span>THE RHODE EDIT</span>
+
+        <h2>A little sweetness.<br>
+            A lot of glow.</h2>
+
+        <p>Your lips, but irresistibly better.</p>
+
+        <button type="button"
+                class="makeup-brand-btn"
+                data-brand="Rhode">
+
+            Discover Rhode &#8594;
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- Discover Our Brands -->
+
+<section class="makeup-brands">
+
+    <span class="makeup-eyebrow">
+        THE BEAUTY ICONS
+    </span>
+
+    <h2>Discover Our Brands</h2>
+
+    <p class="makeup-brands-subtitle">
+        Two iconic brands. Endless ways to glow.
+    </p>
+
+    <div class="makeup-brands-grid">
+
+        <!-- Rare Beauty -->
+
+        <article class="makeup-brand-card rare-brand">
+
+            <img src="../assets/images/makeup/rare-brand.jpeg"
+                 alt="Rare Beauty campaign"
+                 loading="lazy">
+
+            <div class="makeup-brand-overlay">
+
+                <span>BEAUTY WITH PURPOSE</span>
+
+                <h3>Rare Beauty</h3>
+
+                <p>Beauty made to be yourself.</p>
+
+                <button type="button"
+                        class="makeup-brand-btn"
+                        data-brand="Rare Beauty">
+                    Explore Rare Beauty &#8594;
+                </button>
+
+            </div>
+
+        </article>
+
+        <!-- Rhode -->
+
+        <article class="makeup-brand-card rhode-brand">
+
+            <img src="../assets/images/makeup/rhode-brand.jpeg"
+                 alt="Rhode beauty campaign"
+                 loading="lazy">
+
+            <div class="makeup-brand-overlay">
+
+                <span>THE EVERYDAY ESSENTIALS</span>
+
+                <h3>rhode</h3>
+
+                <p>Your everyday effortless glow.</p>
+
+                <button type="button"
+                        class="makeup-brand-btn"
+                        data-brand="Rhode">
+                    Explore Rhode &#8594;
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+            <span class="makeup-eyebrow">YOUR BEAUTY ESSENTIALS</span>
+            <h2>Shop by category</h2>
+
+            <div class="makeup-category-list">
+                <button class="category-btn active" data-category="all">
+                    All Products
+                </button>
+
+                <button class="category-btn" data-category="lips">
+                    Lips
+                </button>
+
+                <button class="category-btn" data-category="face">
+                    Face
+                </button>
+
+                <button class="category-btn" data-category="eyes">
+                    Eyes
+                </button>
+
+                <button class="category-btn" data-category="brows">
+                    Brows
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Product Catalog -->
+        <section class="makeup-catalog" id="makeup-catalog">
+
+            <span class="makeup-eyebrow">CURATED FOR YOU</span>
+            <h2>The Makeup Collection</h2>
+
+            <div class="makeup-filters">
+
+                <select id="makeup-brand" aria-label="Filter by brand">
+    <option value="all">All Brands</option>
+    <option value="Rare Beauty">Rare Beauty</option>
+    <option value="Rhode">Rhode</option>
+</select>
+
+                <input type="search" id="makeup-search"
+                       placeholder="Search makeup..."
+                       aria-label="Search makeup">
+
+                <select id="makeup-sort" aria-label="Sort products">
+                    <option value="default">Featured</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+
+            </div>
+
+            <p id="product-count" aria-live="polite"></p>
+
+            <!-- Products generated by JavaScript -->
+            <div class="makeup-product-grid" id="makeup-products">
+            </div>
+
+        </section>
+
+        <!-- Beauty Quiz -->
+        <section class="makeup-quiz-banner">
+
+            <span class="makeup-eyebrow">PERSONALIZED BEAUTY</span>
+
+            <h2>Your beauty. Your rules.</h2>
+
+            <p>
+                Find the perfect makeup products for your
+                skin tone, style and personality.
+            </p>
+
+            <button class="makeup-btn" id="start-quiz" type="button">
+                Take the Beauty Quiz
+            </button>
+
+        </section>
+
+<!-- The Art of Makeup -->
+
+<section class="makeup-films">
+
+    <span class="makeup-eyebrow">
+        THE BEAUTY FILMS
+    </span>
+
+    <h2>The Art of Makeup.</h2>
+
+    <p class="makeup-films-subtitle">
+        Two moods. One beautiful you.
+    </p>
+
+    <div class="makeup-films-grid">
+
+        <!-- Rare Beauty video -->
+
+        <article class="makeup-film">
+
+            <div class="makeup-film-media">
+
+                <video
+                    src="../assets/images/makeup/rare-motion.mp4"
+                    autoplay muted loop playsinline>
+                </video>
+
+                <span class="makeup-film-label">
+                    RARE BEAUTY
+                </span>
+
+            </div>
+
+            <div class="makeup-film-info">
+
+                <h3>The Art of Blush</h3>
+
+                <p>A little color changes everything.</p>
+
+                <button type="button"
+                        class="makeup-brand-btn makeup-film-btn"
+                        data-brand="Rare Beauty">
+                    Discover Rare Beauty &#8594;
+                </button>
+
+            </div>
+
+        </article>
+
+        <!-- Rhode video -->
+
+        <article class="makeup-film">
+
+            <div class="makeup-film-media">
+
+                <video
+                    src="../assets/images/makeup/lips-motion.mp4"
+                    autoplay muted loop playsinline>
+                </video>
+
+                <span class="makeup-film-label">
+                    RHODE
+                </span>
+
+            </div>
+
+            <div class="makeup-film-info">
+
+                <h3>The Gloss Effect</h3>
+
+                <p>Your everyday dose of glow.</p>
+
+                <button type="button"
+                        class="makeup-brand-btn makeup-film-btn"
+                        data-brand="Rhode">
+                    Discover Rhode &#8594;
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+    <!-- Quiz Modal -->
+    <dialog id="makeup-quiz" class="makeup-quiz">
+
+        <button id="close-quiz" class="quiz-close"
+                aria-label="Close quiz" type="button">
+            &times;
+        </button>
+
+        <h2>Find Your Perfect Match</h2>
+
+        <div id="quiz-content"></div>
+
+    </dialog>
+
+    <!-- Footer -->
+    <footer class="makeup-footer">
+
+        <img src="../assets/images/pg-logo-dark.svg"
+             alt="Pure Glow Cosmetics" width="70">
+
+        <h2>Pure Glow Cosmetics</h2>
+
+        <p>Beauty. Thoughtfully chosen.</p>
+
+        <p>&copy; 2026 Pure Glow Cosmetics.</p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script defer src="../js/catalog.js"></script>
+    <script defer src="../js/search.js"></script>
+    <script defer src="../js/main.js"></script>
+    <script defer src="../js/bag.js"></script>
+    <script defer src="../js/makeup.js"></script>
+
+</body>
+</html>
