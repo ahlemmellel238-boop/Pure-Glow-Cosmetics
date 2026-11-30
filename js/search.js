@@ -12,7 +12,11 @@
   const normalize = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
   const render = () => {
     const terms = normalize(input.value).split(' ').filter(Boolean);
-    const products = [...(window.PureGlowCatalog || []), ...(window.PureGlowHaircare || [])];
+    const products = [
+  ...(window.PureGlowCatalog || []),
+  ...(window.PureGlowHaircare || []),
+  ...(window.PureGlowMakeup || [])
+];
     const matches = products.filter(product => {
       const haystack = normalize([product.name, product.brand, product.description, product.step, product.id].join(' '));
       return terms.every(term => haystack.includes(term));

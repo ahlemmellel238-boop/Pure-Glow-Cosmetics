@@ -1061,3 +1061,54 @@ detailsDialog.addEventListener("close", function() {
     updateCinematicEffect();
 
 })();
+
+
+// Connect Makeup quiz to the Home routine picker
+
+window.addEventListener("load", () => {
+  window.PureGlowQuiz?.connect(() => {
+    document.getElementById("open-quiz")?.click();
+  });
+});
+
+// Connect global search and Home brand links
+
+window.addEventListener("load", () => {
+  const params = new URLSearchParams(window.location.search);
+
+  const productId = params.get("product");
+  const brand = params.get("brand");
+
+  if (brand) {
+    const brandName = brand === "rare-beauty"
+      ? "Rare Beauty"
+      : brand === "rhode"
+        ? "Rhode"
+        : null;
+
+    if (brandName) {
+      displayProducts(
+        makeupProducts.filter(
+          product => product.brand === brandName
+        )
+      );
+    }
+  }
+
+  if (productId) {
+    const product = makeupProducts.find(
+      item => item.id === productId
+    );
+
+    if (!product) return;
+
+    displayProducts([product]);
+
+    document.getElementById("makeup-catalog")
+      ?.scrollIntoView({ behavior: "smooth" });
+
+    if (["rare-blush", "rhode-liptint"].includes(productId)) {
+      openProductDetails(productId);
+    }
+  }
+});

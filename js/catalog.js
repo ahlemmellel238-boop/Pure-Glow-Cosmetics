@@ -268,3 +268,75 @@ window.PureGlowHaircare = [
     imagePath: "assets/images/haircare/loreal-curly-pack.webp",
   },
 ];
+
+// Makeup products — Rare Beauty & Rhode
+
+window.PureGlowMakeup = [
+  {
+    id: "rare-blush",
+    brand: "Rare Beauty",
+    name: "Soft Pinch Liquid Blush",
+    price: 6500,
+    image: "blush rare beauty.jpeg"
+  },
+  {
+    id: "rare-lipoil",
+    brand: "Rare Beauty",
+    name: "Soft Pinch Tinted Lip Oil",
+    price: 5800,
+    image: "soft pinch tinted lip oil.avif"
+  },
+  {
+    id: "rare-highlighter",
+    brand: "Rare Beauty",
+    name: "Positive Light Highlighter",
+    price: 7200,
+    image: "positive light highlighter.avif"
+  },
+  {
+    id: "rare-lipstick",
+    brand: "Rare Beauty",
+    name: "Kind Words Matte Lipstick",
+    price: 5900,
+    image: "kind words matte lipstick.jpeg"
+  },
+  {
+    id: "rare-mascara",
+    brand: "Rare Beauty",
+    name: "Perfect Strokes Mascara",
+    price: 5500,
+    image: "perfect strokes mascara.jpeg"
+  },
+  {
+    id: "rare-brow",
+    brand: "Rare Beauty",
+    name: "Brow Harmony Precision Pencil",
+    price: 4800,
+    image: "Brow Harmony Precision Pencil.webp"
+  },
+  {
+    id: "rhode-blush",
+    brand: "Rhode",
+    name: "Pocket Blush",
+    price: 7500,
+    image: "pocket blush.jpg"
+  },
+  {
+    id: "rhode-liptint",
+    brand: "Rhode",
+    name: "Peptide Lip Tint",
+    price: 5900,
+    image: "peptide lip tint.jpg"
+  },
+  {
+    id: "rhode-treatment",
+    brand: "Rhode",
+    name: "Peptide Lip Treatment",
+    price: 5200,
+    image: "peptide lip treatment.jpeg"
+  }
+].map(product => ({
+  ...product,
+  page: "pages/makeup.html",
+  imagePath: `assets/images/makeup/${product.image}`
+}));
