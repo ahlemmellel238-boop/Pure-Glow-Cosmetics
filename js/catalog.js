@@ -284,28 +284,28 @@ window.PureGlowMakeup = [
     brand: "Rare Beauty",
     name: "Soft Pinch Tinted Lip Oil",
     price: 5800,
-    image: "soft pinch tinted lip oil.avif"
+    image: "Soft Pinch Tinted Lip Oil.avif"
   },
   {
     id: "rare-highlighter",
     brand: "Rare Beauty",
     name: "Positive Light Highlighter",
     price: 7200,
-    image: "positive light highlighter.avif"
+    image: "Positive Light Highlighter.avif"
   },
   {
     id: "rare-lipstick",
     brand: "Rare Beauty",
     name: "Kind Words Matte Lipstick",
     price: 5900,
-    image: "kind words matte lipstick.jpeg"
+    image: "Kind Words Matte Lipstick.jpeg"
   },
   {
     id: "rare-mascara",
     brand: "Rare Beauty",
     name: "Perfect Strokes Mascara",
     price: 5500,
-    image: "perfect strokes mascara.jpeg"
+    image: "Perfect Strokes Mascara.jpeg"
   },
   {
     id: "rare-brow",
@@ -319,21 +319,21 @@ window.PureGlowMakeup = [
     brand: "Rhode",
     name: "Pocket Blush",
     price: 7500,
-    image: "pocket blush.jpg"
+    image: "Pocket Blush.jpg"
   },
   {
     id: "rhode-liptint",
     brand: "Rhode",
     name: "Peptide Lip Tint",
     price: 5900,
-    image: "peptide lip tint.jpg"
+    image: "Peptide Lip Tint.jpg"
   },
   {
     id: "rhode-treatment",
     brand: "Rhode",
     name: "Peptide Lip Treatment",
     price: 5200,
-    image: "peptide lip treatment.jpeg"
+    image: "Peptide Lip Treatment.jpeg"
   }
 ].map(product => ({
   ...product,
