@@ -23,7 +23,7 @@ const makeupProducts = [
         brand: "Rare Beauty",
         category: "lips",
         price: 5800,
-        image: "soft pinch tinted lip oil.avif",
+        image: "Soft Pinch Tinted Lip Oil.avif",
         shades: ["Hope", "Honesty", "Delight", "Wonder"],
         colors: ["#BC7B85", "#AD7965", "#945E53", "#AA5069"]
     },
@@ -33,7 +33,7 @@ const makeupProducts = [
         brand: "Rare Beauty",
         category: "face",
         price: 7200,
-        image: "positive light highlighter.avif",
+        image: "Positive Light Highlighter.avif",
         shades: ["Exhilarate", "Enlighten", "Flaunt"],
         colors: ["#E5C99D", "#F0E1CF", "#C69A69"]
     },
@@ -43,7 +43,7 @@ const makeupProducts = [
         brand: "Rare Beauty",
         category: "lips",
         price: 5900,
-        image: "kind words matte lipstick.jpeg",
+        image: "Kind Words Matte Lipstick.jpeg",
         shades: ["Humble", "Talented", "Bold"],
         colors: ["#C88C89", "#B48672", "#994D45"]
     },
@@ -53,7 +53,7 @@ const makeupProducts = [
         brand: "Rare Beauty",
         category: "eyes",
         price: 5500,
-        image: "perfect strokes mascara.jpeg",
+        image: "Perfect Strokes Mascara.jpeg",
         shades: ["Black"],
         colors: ["#222222"]
     },
@@ -63,7 +63,7 @@ const makeupProducts = [
         brand: "Rare Beauty",
         category: "brows",
         price: 4800,
-        image: "brow harmony precision pencil.webp",
+        image: "Brow Harmony Precision Pencil.webp",
         shades: ["Soft Brown", "Medium Brown", "Deep Brown"],
         colors: ["#A27B60", "#76523E", "#432E25"]
     },
@@ -73,7 +73,7 @@ const makeupProducts = [
         brand: "Rhode",
         category: "face",
         price: 7500,
-        image: "pocket blush.jpg",
+        image: "Pocket Blush.jpg",
         shades: ["Piggy", "Freckle", "Sleepy Girl", "Spicy Marg"],
         colors: ["#E9A0B5", "#BB806C", "#B17A8C", "#C85D48"]
     },
@@ -83,7 +83,7 @@ const makeupProducts = [
         brand: "Rhode",
         category: "lips",
         price: 5900,
-        image: "peptide lip tint.jpg",
+        image: "Peptide Lip Tint.jpg",
         shades: ["Ribbon", "Toast", "Raspberry Jelly", "Espresso"],
         colors: ["#E2ADB7", "#AE8070", "#943F60", "#67463C"]
     },
@@ -93,7 +93,7 @@ const makeupProducts = [
         brand: "Rhode",
         category: "lips",
         price: 5200,
-        image: "peptide lip treatment.jpeg",
+        image: "Peptide Lip Treatment.jpeg",
         shades: ["Unscented", "Vanilla", "Salted Caramel"],
         colors: ["#D8D5D1", "#EADBC5", "#BC8C65"]
     }
@@ -177,7 +177,7 @@ function displayProducts(products) {
                         src="../assets/images/makeup/${product.image}"
                         alt="${product.name}"
                         loading="lazy"
-                        onerror="this.onerror=null;this.src='../assets/images/editorial/makeup-editorial.webp';"
+                        onerror="this.onerror=null;this.src='../assets/images/editorial/home-makeup.jpg';"
                     >
 
                     <button type="button"
@@ -194,9 +194,6 @@ function displayProducts(products) {
                     <span class="makeup-product-brand">
                         ${product.brand}
                     </span>
-
-                    <h3>${product.name}</h3>
-
 
                     <h3>${product.name}</h3>
 
